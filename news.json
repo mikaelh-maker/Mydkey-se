@@ -1,6 +1,22 @@
 {
- "updated": "2026-11-29T14:14+00:00",
+ "updated": "2026-11-29T23:07+00:00",
  "items": [
+  {
+   "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+   "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-11-29T15:16+00:00"
+  },
+  {
+   "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+   "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-11-29T14:20+00:00"
+  },
   {
    "title": "College Board confirms data breach after unauthorized password changes",
    "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
@@ -16,22 +32,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-11-28T15:32+00:00"
-  },
-  {
-   "title": "pCloud confirms password manager hack after suspicious login alerts",
-   "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-11-27T19:26+00:00"
-  },
-  {
-   "title": "New Boston Scientific data breach exposes personal, medical info",
-   "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-11-27T18:57+00:00"
   },
   {
    "title": "AI-attackerna är här nu",
@@ -176,14 +176,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-11-20T20:59+00:00"
-  },
-  {
-   "title": "Man hired by Russia spied on Silicon Valley tech and defense company, feds say",
-   "url": "https://arstechnica.com/security/2026/11/man-charged-with-spying-on-silicon-valley-tech-and-defense-company-for-russia/",
-   "source": "Ars Technica",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-11-19T20:29+00:00"
   }
  ]
 }
