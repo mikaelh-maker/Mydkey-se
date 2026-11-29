@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:47+00:00",
+ "updated": "2026-11-29T14:14+00:00",
  "items": [
   {
    "title": "College Board confirms data breach after unauthorized password changes",
@@ -184,14 +184,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-11-19T20:29+00:00"
-  },
-  {
-   "title": "Kritisk sårbarhet i Apache Axis",
-   "url": "https://www.cert.se/2026/11/kritisk-sarbarhet-i-apache.html",
-   "source": "CERT-SE",
-   "lang": "sv",
-   "topic": "sec",
-   "date": "2026-11-19T12:00+00:00"
   }
  ]
 }
