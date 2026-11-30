@@ -1,85 +1,117 @@
 {
- "updated": "2026-11-29T23:07+00:00",
+ "updated": "2026-11-30T16:54+00:00",
  "items": [
   {
-   "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-   "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-11-29T15:16+00:00"
-  },
-  {
-   "title": "Webz.io launches self-service dark web APIs with free monthly credits",
-   "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-11-29T14:20+00:00"
-  },
-  {
-   "title": "College Board confirms data breach after unauthorized password changes",
-   "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-11-28T17:45+00:00"
-  },
-  {
-   "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-   "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-11-28T15:32+00:00"
-  },
-  {
-   "title": "AI-attackerna är här nu",
-   "url": "https://computersweden.se/article/4253856/ai-attackerna-ar-har-nu.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-11-27T14:17+00:00"
-  },
-  {
-   "title": "Humanoida robotar tar plats i Volvo Cars fabriker",
-   "url": "https://computersweden.se/article/4254014/humanoida-robotar-tar-plats-i-volvo-cars-fabriker.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-11-27T14:16+00:00"
-  },
-  {
-   "title": "Hackarintrång i amerikanska flygvapnets molnplattform",
-   "url": "https://computersweden.se/article/4253986/hackarintrang-i-amerikanska-flygvapnets-molnplattform.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-11-27T14:15+00:00"
-  },
-  {
-   "title": "Japan’s education ministry discloses breach of government procurement system",
-   "url": "https://therecord.media/japan-education-ministry-cyberattack",
+   "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
+   "url": "https://therecord.media/cyberattack-college-board-ai",
    "source": "The Record",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-11-27T14:15+00:00"
+   "date": "2026-11-30T16:45+00:00"
   },
   {
-   "title": "Microsoft släpper nöduppdatering till Windows Server efter krascher",
-   "url": "https://computersweden.se/article/4254024/microsoft-slapper-noduppdatering-till-windows-server-efter-krascher.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-11-27T14:14+00:00"
+   "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-11-30T16:20+00:00"
   },
   {
-   "title": "Software giant SAP confirms cyber incident amid reports of source code breach",
-   "url": "https://therecord.media/sap-germany-cyberattack-github",
+   "title": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
+   "url": "https://therecord.media/kazakhstan-bilimclass-second-breach",
    "source": "The Record",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-11-27T13:15+00:00"
+   "date": "2026-11-30T15:55+00:00"
+  },
+  {
+   "title": "Nationellt cybersäkerhetscenter varnar för AI-assisterade cyberangrepp",
+   "url": "https://computersweden.se/article/4254524/nationellt-cybersakerhetscenter-varnar-for-ai-assisterade-cyberangrepp.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-11-30T15:01+00:00"
+  },
+  {
+   "title": "AI agents can cut security corners—and you wouldn’t even notice",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-11-30T15:01+00:00"
+  },
+  {
+   "title": "USA:s diplomater uppmanas försvara Cloud Act utomlands",
+   "url": "https://computersweden.se/article/4254545/usas-diplomater-uppmanas-forsvara-cloud-act-utomlands.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-11-30T15:00+00:00"
+  },
+  {
+   "title": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
+   "url": "https://therecord.media/russia-post-cyberattack-sentencing",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-11-30T15:00+00:00"
+  },
+  {
+   "title": "Europeer använder AI på jobbet i ungefär samma utsträckning som amerikaner",
+   "url": "https://computersweden.se/article/4254532/europeer-anvander-ai-pa-jobbet-i-ungefar-samma-utstrackning-som-amerikaner.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-11-30T14:58+00:00"
+  },
+  {
+   "title": "Japan’s JERA power company says it was hacked",
+   "url": "https://therecord.media/japan-jera-cyberattack-energy",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-11-30T13:30+00:00"
+  },
+  {
+   "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-11-30T13:08+00:00"
+  },
+  {
+   "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-11-30T12:39+00:00"
+  },
+  {
+   "title": "Amazon utmanar Microsoft med AI-baserat Office-paket",
+   "url": "https://computersweden.se/article/4254401/amazon-utmanar-microsoft-med-ai-baserat-office-paket.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-11-30T11:35+00:00"
+  },
+  {
+   "title": "AI learns from us. How can we learn from AI?",
+   "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-11-30T10:00+00:00"
+  },
+  {
+   "title": "AI-assisterade cyberangrepp och vikten av grundläggande cybersäkerhetsarbete",
+   "url": "https://www.cert.se/2026/11/AI-assisterade-cyberangrepp-och-vikten-av-grundlaggande-cybersakerhetsarbete.html",
+   "source": "CERT-SE",
+   "lang": "sv",
+   "topic": "sec",
+   "date": "2026-11-30T08:00+00:00"
   },
   {
    "title": "Our 2027 Innovators Under 35 competition is now open",
@@ -98,22 +130,6 @@
    "date": "2026-11-27T10:00+00:00"
   },
   {
-   "title": "Cyberattack disrupts global news distribution platform at France’s AFP",
-   "url": "https://therecord.media/france-afp-hit-by-cyberattack",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-11-27T00:00+00:00"
-  },
-  {
-   "title": "British government takes services offline following ‘cyber incident’",
-   "url": "https://therecord.media/uk-department-work-pensions-cyber-incident",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-11-27T00:00+00:00"
-  },
-  {
    "title": "The next generation of bionic hands is here—and they can feel",
    "url": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/",
    "source": "MIT Technology Review",
@@ -128,14 +144,6 @@
    "lang": "en",
    "topic": "it",
    "date": "2026-11-25T18:38+00:00"
-  },
-  {
-   "title": "How data centers are driving a US natural-gas boom",
-   "url": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-11-25T17:00+00:00"
   },
   {
    "title": "A familiar Iranian hacking group has found a new way to cause chaos",
