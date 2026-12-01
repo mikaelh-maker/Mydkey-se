@@ -1,6 +1,86 @@
 {
- "updated": "2026-11-30T16:54+00:00",
+ "updated": "2026-12-01T07:43+00:00",
  "items": [
+  {
+   "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+   "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-01T07:00+00:00"
+  },
+  {
+   "title": "Agentisk AI följer den gamla vanliga införandecykeln",
+   "url": "https://computersweden.se/article/4254347/agentbaserad-ai-foljer-samma-gamla-inforandecykel-inom-foretagsvarlden.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-01T04:00+00:00"
+  },
+  {
+   "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+   "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+   "source": "Ars Technica",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-11-30T23:29+00:00"
+  },
+  {
+   "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-11-30T23:16+00:00"
+  },
+  {
+   "title": "Google to stop blocking search history for users who opt not to share it for AI training",
+   "url": "https://therecord.media/google-allows-search-history-users-opt-out-ai-training",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-11-30T21:30+00:00"
+  },
+  {
+   "title": "Turnitin confirms student data exposed in education platform breach",
+   "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-11-30T21:26+00:00"
+  },
+  {
+   "title": "Ghana warns of cyberattacks on financial system amid banking disruptions",
+   "url": "https://therecord.media/ghana-cyberattack-financial-system",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-11-30T21:15+00:00"
+  },
+  {
+   "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+   "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-11-30T20:18+00:00"
+  },
+  {
+   "title": "Amazon takes another shot at productivity software, this time with AI agents",
+   "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+   "source": "Ars Technica",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-11-30T20:13+00:00"
+  },
+  {
+   "title": "AI has helped crack the No. 1 problem in math. What now?",
+   "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-11-30T18:19+00:00"
+  },
   {
    "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
    "url": "https://therecord.media/cyberattack-college-board-ai",
@@ -10,12 +90,12 @@
    "date": "2026-11-30T16:45+00:00"
   },
   {
-   "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-   "source": "BleepingComputer",
+   "title": "Here’s what you need to know about AI’s potential threat to encryption",
+   "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+   "source": "MIT Technology Review",
    "lang": "en",
-   "topic": "sec",
-   "date": "2026-11-30T16:20+00:00"
+   "topic": "it",
+   "date": "2026-11-30T16:40+00:00"
   },
   {
    "title": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
@@ -34,27 +114,11 @@
    "date": "2026-11-30T15:01+00:00"
   },
   {
-   "title": "AI agents can cut security corners—and you wouldn’t even notice",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-11-30T15:01+00:00"
-  },
-  {
    "title": "USA:s diplomater uppmanas försvara Cloud Act utomlands",
    "url": "https://computersweden.se/article/4254545/usas-diplomater-uppmanas-forsvara-cloud-act-utomlands.html",
    "source": "Computer Sweden",
    "lang": "sv",
    "topic": "it",
-   "date": "2026-11-30T15:00+00:00"
-  },
-  {
-   "title": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
-   "url": "https://therecord.media/russia-post-cyberattack-sentencing",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
    "date": "2026-11-30T15:00+00:00"
   },
   {
@@ -64,38 +128,6 @@
    "lang": "sv",
    "topic": "it",
    "date": "2026-11-30T14:58+00:00"
-  },
-  {
-   "title": "Japan’s JERA power company says it was hacked",
-   "url": "https://therecord.media/japan-jera-cyberattack-energy",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-11-30T13:30+00:00"
-  },
-  {
-   "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
-   "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-11-30T13:08+00:00"
-  },
-  {
-   "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-11-30T12:39+00:00"
-  },
-  {
-   "title": "Amazon utmanar Microsoft med AI-baserat Office-paket",
-   "url": "https://computersweden.se/article/4254401/amazon-utmanar-microsoft-med-ai-baserat-office-paket.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-11-30T11:35+00:00"
   },
   {
    "title": "AI learns from us. How can we learn from AI?",
@@ -120,22 +152,6 @@
    "lang": "en",
    "topic": "it",
    "date": "2026-11-27T10:48+00:00"
-  },
-  {
-   "title": "How cutting-edge prosthetics can help probe the human mind",
-   "url": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-11-27T10:00+00:00"
-  },
-  {
-   "title": "The next generation of bionic hands is here—and they can feel",
-   "url": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-11-26T09:59+00:00"
   },
   {
    "title": "Backblaze explains why it's sharing customer information with advertisers",
@@ -168,22 +184,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-11-24T12:30+00:00"
-  },
-  {
-   "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
-   "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-   "source": "Krebs on Security",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-11-21T00:36+00:00"
-  },
-  {
-   "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
-   "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-   "source": "Ars Technica",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-11-20T20:59+00:00"
   }
  ]
 }
