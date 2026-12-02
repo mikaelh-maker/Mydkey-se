@@ -1,69 +1,133 @@
 {
- "updated": "2026-12-01T07:43+00:00",
+ "updated": "2026-12-02T06:53+00:00",
  "items": [
   {
-   "title": "Xerox replacing UK printer QR labels after old domain serves porn",
-   "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-01T07:00+00:00"
-  },
-  {
-   "title": "Agentisk AI följer den gamla vanliga införandecykeln",
-   "url": "https://computersweden.se/article/4254347/agentbaserad-ai-foljer-samma-gamla-inforandecykel-inom-foretagsvarlden.html",
+   "title": "Fullt kaos väntar på marknaden för AI-agenter",
+   "url": "https://computersweden.se/article/4255030/vem-kommer-att-dominera-marknaden-for-agentbaserad-ai-de-forsta-tecknen-tyder-pa-kaos.html",
    "source": "Computer Sweden",
    "lang": "sv",
    "topic": "it",
-   "date": "2026-12-01T04:00+00:00"
+   "date": "2026-12-02T04:30+00:00"
   },
   {
-   "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+   "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+   "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-01T21:59+00:00"
+  },
+  {
+   "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-01T20:35+00:00"
+  },
+  {
+   "title": "UK probes suspected AI-powered cyberattack on pensions department",
+   "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-01T19:59+00:00"
+  },
+  {
+   "title": "Russia’s VK sneaks back onto App Store disguised as an app for dog owners",
+   "url": "https://therecord.media/vkontakte-sneaks-back-onto-app-store-dog-owner-app",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-01T19:30+00:00"
+  },
+  {
+   "title": "Italian security firm fined for alleged secret tracking of workers’ geolocations",
+   "url": "https://therecord.media/securitalia-italy-security-company-fined-tracking-workers",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-01T19:25+00:00"
+  },
+  {
+   "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+   "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+   "source": "Ars Technica",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-01T19:17+00:00"
+  },
+  {
+   "title": "Government systems in Illinois, Alabama taken down after cybersecurity incidents",
+   "url": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-01T18:39+00:00"
+  },
+  {
+   "title": "Tech startup founders get FBI warning about emerging crypto theft scam",
+   "url": "https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-01T18:09+00:00"
+  },
+  {
+   "title": "Canada says AI-driven attack breached its export permit system",
+   "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-01T18:07+00:00"
+  },
+  {
+   "title": "AI kan knäcka kvantsäker kryptering – men det tar längre tid än universums livslängd",
+   "url": "https://computersweden.se/article/4255197/ai-kan-knacka-kvantsaker-kryptering-men-det-tar-langre-tid-an-universums-livslangd.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-01T14:53+00:00"
+  },
+  {
+   "title": "Sverige-ID är här – ny statlig e-legitimation",
+   "url": "https://computersweden.se/article/4255229/sverige-id-ar-har-ny-statlig-e-legitimation.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-01T14:52+00:00"
+  },
+  {
+   "title": "Nvidia lanserar ny AI-hårdvara för rymden",
+   "url": "https://computersweden.se/article/4255210/nvidia-lanserar-ny-ai-hardvara-for-rymden.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-01T14:52+00:00"
+  },
+  {
+   "title": "NCSC statement on recent post-quantum cryptography research",
+   "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+   "source": "NCSC UK",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-01T12:00+00:00"
+  },
+  {
+   "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+   "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-01T10:25+00:00"
+  },
+  {
+   "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
    "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
    "source": "Ars Technica",
    "lang": "en",
    "topic": "it",
    "date": "2026-11-30T23:29+00:00"
-  },
-  {
-   "title": "New Google Authenticator update locks iOS 27 users out of accounts",
-   "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-11-30T23:16+00:00"
-  },
-  {
-   "title": "Google to stop blocking search history for users who opt not to share it for AI training",
-   "url": "https://therecord.media/google-allows-search-history-users-opt-out-ai-training",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-11-30T21:30+00:00"
-  },
-  {
-   "title": "Turnitin confirms student data exposed in education platform breach",
-   "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-11-30T21:26+00:00"
-  },
-  {
-   "title": "Ghana warns of cyberattacks on financial system amid banking disruptions",
-   "url": "https://therecord.media/ghana-cyberattack-financial-system",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-11-30T21:15+00:00"
-  },
-  {
-   "title": "German drugstore dm discloses Bazaarvoice customer data breach",
-   "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-11-30T20:18+00:00"
   },
   {
    "title": "Amazon takes another shot at productivity software, this time with AI agents",
@@ -82,52 +146,12 @@
    "date": "2026-11-30T18:19+00:00"
   },
   {
-   "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
-   "url": "https://therecord.media/cyberattack-college-board-ai",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-11-30T16:45+00:00"
-  },
-  {
    "title": "Here’s what you need to know about AI’s potential threat to encryption",
    "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
    "source": "MIT Technology Review",
    "lang": "en",
    "topic": "it",
    "date": "2026-11-30T16:40+00:00"
-  },
-  {
-   "title": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
-   "url": "https://therecord.media/kazakhstan-bilimclass-second-breach",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-11-30T15:55+00:00"
-  },
-  {
-   "title": "Nationellt cybersäkerhetscenter varnar för AI-assisterade cyberangrepp",
-   "url": "https://computersweden.se/article/4254524/nationellt-cybersakerhetscenter-varnar-for-ai-assisterade-cyberangrepp.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-11-30T15:01+00:00"
-  },
-  {
-   "title": "USA:s diplomater uppmanas försvara Cloud Act utomlands",
-   "url": "https://computersweden.se/article/4254545/usas-diplomater-uppmanas-forsvara-cloud-act-utomlands.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-11-30T15:00+00:00"
-  },
-  {
-   "title": "Europeer använder AI på jobbet i ungefär samma utsträckning som amerikaner",
-   "url": "https://computersweden.se/article/4254532/europeer-anvander-ai-pa-jobbet-i-ungefar-samma-utstrackning-som-amerikaner.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-11-30T14:58+00:00"
   },
   {
    "title": "AI learns from us. How can we learn from AI?",
@@ -144,14 +168,6 @@
    "lang": "sv",
    "topic": "sec",
    "date": "2026-11-30T08:00+00:00"
-  },
-  {
-   "title": "Our 2027 Innovators Under 35 competition is now open",
-   "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-11-27T10:48+00:00"
   },
   {
    "title": "Backblaze explains why it's sharing customer information with advertisers",
@@ -176,14 +192,6 @@
    "lang": "sv",
    "topic": "sec",
    "date": "2026-11-24T14:00+00:00"
-  },
-  {
-   "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
-   "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
-   "source": "Ars Technica",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-11-24T12:30+00:00"
   }
  ]
 }
