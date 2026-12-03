@@ -1,53 +1,133 @@
 {
- "updated": "2026-12-02T06:53+00:00",
+ "updated": "2026-12-03T11:33+00:00",
  "items": [
   {
-   "title": "Fullt kaos väntar på marknaden för AI-agenter",
-   "url": "https://computersweden.se/article/4255030/vem-kommer-att-dominera-marknaden-for-agentbaserad-ai-de-forsta-tecknen-tyder-pa-kaos.html",
+   "title": "UK announces ransomware payment ban for public sector orgs",
+   "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-03T11:33+00:00"
+  },
+  {
+   "title": "Techjättar larmar: inför kvantsäker kryptering snarast",
+   "url": "https://computersweden.se/article/4256172/techjattar-larmar-infor-kvantsaker-kryptering-snarast.html",
    "source": "Computer Sweden",
    "lang": "sv",
    "topic": "it",
-   "date": "2026-12-02T04:30+00:00"
+   "date": "2026-12-03T11:16+00:00"
   },
   {
-   "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-   "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+   "title": "Open AI släpper AI-assistenten Dots i Sverige",
+   "url": "https://computersweden.se/article/4256178/open-ai-slapper-ai-assistenten-dots-i-sverige.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-03T11:15+00:00"
+  },
+  {
+   "title": "Google rullar ut nya röstmodellen Gemini 4 Live",
+   "url": "https://computersweden.se/article/4256197/google-rullar-ut-nya-rostmodellen-gemini-4-live.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-03T11:14+00:00"
+  },
+  {
+   "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
    "source": "BleepingComputer",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-01T21:59+00:00"
+   "date": "2026-12-03T10:20+00:00"
   },
   {
-   "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-   "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+   "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
    "source": "BleepingComputer",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-01T20:35+00:00"
+   "date": "2026-12-03T09:08+00:00"
   },
   {
-   "title": "UK probes suspected AI-powered cyberattack on pensions department",
-   "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+   "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
    "source": "BleepingComputer",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-01T19:59+00:00"
+   "date": "2026-12-03T07:25+00:00"
   },
   {
-   "title": "Russia’s VK sneaks back onto App Store disguised as an app for dog owners",
-   "url": "https://therecord.media/vkontakte-sneaks-back-onto-app-store-dog-owner-app",
+   "title": "Så hanterar Copilot-kunder skiftet till användningsbaserad fakturering",
+   "url": "https://computersweden.se/article/4255641/hur-copilots-kunder-hanterar-overgangen-till-anvandningsbaserad-fakturering.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-03T04:30+00:00"
+  },
+  {
+   "title": "Flock announces major staff reduction amid ongoing backlash",
+   "url": "https://therecord.media/flock-safety-cameras-layoffs",
    "source": "The Record",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-01T19:30+00:00"
+   "date": "2026-12-02T21:30+00:00"
   },
   {
-   "title": "Italian security firm fined for alleged secret tracking of workers’ geolocations",
-   "url": "https://therecord.media/securitalia-italy-security-company-fined-tracking-workers",
+   "title": "NSO Group had ‘full access’ to data collected through spyware, Polish PM says",
+   "url": "https://therecord.media/spyware-pegasus-poland-israel",
    "source": "The Record",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-01T19:25+00:00"
+   "date": "2026-12-02T19:15+00:00"
+  },
+  {
+   "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
+   "url": "https://therecord.media/accenture-foxconn-ransomware-cyber",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-02T18:30+00:00"
+  },
+  {
+   "title": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance",
+   "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-02T17:55+00:00"
+  },
+  {
+   "title": "How renewables can work together for cheaper power",
+   "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-02T17:01+00:00"
+  },
+  {
+   "title": "Lawmakers Probe Data Security at ID Verification Firms",
+   "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+   "source": "Krebs on Security",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-02T15:17+00:00"
+  },
+  {
+   "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+   "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+   "source": "NCSC UK",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-02T12:00+00:00"
+  },
+  {
+   "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+   "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-02T10:00+00:00"
   },
   {
    "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
@@ -56,54 +136,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-01T19:17+00:00"
-  },
-  {
-   "title": "Government systems in Illinois, Alabama taken down after cybersecurity incidents",
-   "url": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-01T18:39+00:00"
-  },
-  {
-   "title": "Tech startup founders get FBI warning about emerging crypto theft scam",
-   "url": "https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-01T18:09+00:00"
-  },
-  {
-   "title": "Canada says AI-driven attack breached its export permit system",
-   "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-01T18:07+00:00"
-  },
-  {
-   "title": "AI kan knäcka kvantsäker kryptering – men det tar längre tid än universums livslängd",
-   "url": "https://computersweden.se/article/4255197/ai-kan-knacka-kvantsaker-kryptering-men-det-tar-langre-tid-an-universums-livslangd.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-01T14:53+00:00"
-  },
-  {
-   "title": "Sverige-ID är här – ny statlig e-legitimation",
-   "url": "https://computersweden.se/article/4255229/sverige-id-ar-har-ny-statlig-e-legitimation.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-01T14:52+00:00"
-  },
-  {
-   "title": "Nvidia lanserar ny AI-hårdvara för rymden",
-   "url": "https://computersweden.se/article/4255210/nvidia-lanserar-ny-ai-hardvara-for-rymden.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-01T14:52+00:00"
   },
   {
    "title": "NCSC statement on recent post-quantum cryptography research",
@@ -146,22 +178,6 @@
    "date": "2026-11-30T18:19+00:00"
   },
   {
-   "title": "Here’s what you need to know about AI’s potential threat to encryption",
-   "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-11-30T16:40+00:00"
-  },
-  {
-   "title": "AI learns from us. How can we learn from AI?",
-   "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-11-30T10:00+00:00"
-  },
-  {
    "title": "AI-assisterade cyberangrepp och vikten av grundläggande cybersäkerhetsarbete",
    "url": "https://www.cert.se/2026/11/AI-assisterade-cyberangrepp-och-vikten-av-grundlaggande-cybersakerhetsarbete.html",
    "source": "CERT-SE",
@@ -176,22 +192,6 @@
    "lang": "en",
    "topic": "it",
    "date": "2026-11-25T18:38+00:00"
-  },
-  {
-   "title": "A familiar Iranian hacking group has found a new way to cause chaos",
-   "url": "https://arstechnica.com/security/2026/11/a-familiar-iranian-hacking-group-has-found-a-new-way-to-cause-chaos/",
-   "source": "Ars Technica",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-11-25T14:29+00:00"
-  },
-  {
-   "title": "Facit för CERT-SE CTF 2026",
-   "url": "https://www.cert.se/2026/11/facit-for-cert-se-ctf-2026.html",
-   "source": "CERT-SE",
-   "lang": "sv",
-   "topic": "sec",
-   "date": "2026-11-24T14:00+00:00"
   }
  ]
 }
