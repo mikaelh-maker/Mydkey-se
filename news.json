@@ -1,13 +1,109 @@
 {
- "updated": "2026-12-03T11:33+00:00",
+ "updated": "2026-12-04T08:17+00:00",
  "items": [
   {
-   "title": "UK announces ransomware payment ban for public sector orgs",
-   "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+   "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+   "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
    "source": "BleepingComputer",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-03T11:33+00:00"
+   "date": "2026-12-04T07:37+00:00"
+  },
+  {
+   "title": "Så övertygar du finanschefen om investeringar i cybersäkerhet",
+   "url": "https://computersweden.se/article/4256141/sa-har-overtygar-du-din-ekonomichef-om-avkastningen-pa-investeringar-i-cybersakerhet.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-04T04:03+00:00"
+  },
+  {
+   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-04T01:08+00:00"
+  },
+  {
+   "title": "The NSA's six steps to prepare for post-quantum cryptography",
+   "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+   "source": "Ars Technica",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-03T22:46+00:00"
+  },
+  {
+   "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-03T22:14+00:00"
+  },
+  {
+   "title": "American Bar Association battles AI-powered cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-03T21:39+00:00"
+  },
+  {
+   "title": "European Commission: Meta likely broke the law by allowing scam ads",
+   "url": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-03T20:18+00:00"
+  },
+  {
+   "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+   "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+   "source": "Ars Technica",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-03T19:28+00:00"
+  },
+  {
+   "title": "Port of Rotterdam investigating theft of employee data",
+   "url": "https://therecord.media/rotterdam-port-cyberattack-data",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-03T17:45+00:00"
+  },
+  {
+   "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
+   "url": "https://therecord.media/france-cyberattack-bred-breach",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-03T16:15+00:00"
+  },
+  {
+   "title": "Uppdatering från NCSC gällande kvantsäker kryptografi",
+   "url": "https://www.cert.se/2026/12/uppdatering-fran-ncsc-gallande-kvantsakerkryptografi.html",
+   "source": "CERT-SE",
+   "lang": "sv",
+   "topic": "sec",
+   "date": "2026-12-03T15:29+00:00"
+  },
+  {
+   "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
+   "url": "https://therecord.media/uk-cryptography-cyber-encryption",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-03T15:15+00:00"
+  },
+  {
+   "title": "Svenska kraftnät pausar nya datacenter",
+   "url": "https://computersweden.se/article/4256289/svenska-kraftnat-pausar-nya-datacenter.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-03T14:28+00:00"
   },
   {
    "title": "Techjättar larmar: inför kvantsäker kryptering snarast",
@@ -15,87 +111,15 @@
    "source": "Computer Sweden",
    "lang": "sv",
    "topic": "it",
-   "date": "2026-12-03T11:16+00:00"
+   "date": "2026-12-03T14:26+00:00"
   },
   {
-   "title": "Open AI släpper AI-assistenten Dots i Sverige",
-   "url": "https://computersweden.se/article/4256178/open-ai-slapper-ai-assistenten-dots-i-sverige.html",
+   "title": "Storbritannien inför förbud mot att betala ransomware-krav",
+   "url": "https://computersweden.se/article/4256303/storbritannien-infor-forbud-mot-att-betala-ransomware-krav.html",
    "source": "Computer Sweden",
    "lang": "sv",
    "topic": "it",
-   "date": "2026-12-03T11:15+00:00"
-  },
-  {
-   "title": "Google rullar ut nya röstmodellen Gemini 4 Live",
-   "url": "https://computersweden.se/article/4256197/google-rullar-ut-nya-rostmodellen-gemini-4-live.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-03T11:14+00:00"
-  },
-  {
-   "title": "Microsoft: November Windows updates break Autodesk cloud sync",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-03T10:20+00:00"
-  },
-  {
-   "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
-   "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-03T09:08+00:00"
-  },
-  {
-   "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-03T07:25+00:00"
-  },
-  {
-   "title": "Så hanterar Copilot-kunder skiftet till användningsbaserad fakturering",
-   "url": "https://computersweden.se/article/4255641/hur-copilots-kunder-hanterar-overgangen-till-anvandningsbaserad-fakturering.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-03T04:30+00:00"
-  },
-  {
-   "title": "Flock announces major staff reduction amid ongoing backlash",
-   "url": "https://therecord.media/flock-safety-cameras-layoffs",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-02T21:30+00:00"
-  },
-  {
-   "title": "NSO Group had ‘full access’ to data collected through spyware, Polish PM says",
-   "url": "https://therecord.media/spyware-pegasus-poland-israel",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-02T19:15+00:00"
-  },
-  {
-   "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
-   "url": "https://therecord.media/accenture-foxconn-ransomware-cyber",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-02T18:30+00:00"
-  },
-  {
-   "title": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance",
-   "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-02T17:55+00:00"
+   "date": "2026-12-03T14:26+00:00"
   },
   {
    "title": "How renewables can work together for cheaper power",
@@ -146,14 +170,6 @@
    "date": "2026-12-01T12:00+00:00"
   },
   {
-   "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-   "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-01T10:25+00:00"
-  },
-  {
    "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
    "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
    "source": "Ars Technica",
@@ -170,28 +186,12 @@
    "date": "2026-11-30T20:13+00:00"
   },
   {
-   "title": "AI has helped crack the No. 1 problem in math. What now?",
-   "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-11-30T18:19+00:00"
-  },
-  {
    "title": "AI-assisterade cyberangrepp och vikten av grundläggande cybersäkerhetsarbete",
    "url": "https://www.cert.se/2026/11/AI-assisterade-cyberangrepp-och-vikten-av-grundlaggande-cybersakerhetsarbete.html",
    "source": "CERT-SE",
    "lang": "sv",
    "topic": "sec",
    "date": "2026-11-30T08:00+00:00"
-  },
-  {
-   "title": "Backblaze explains why it's sharing customer information with advertisers",
-   "url": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
-   "source": "Ars Technica",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-11-25T18:38+00:00"
   }
  ]
 }
