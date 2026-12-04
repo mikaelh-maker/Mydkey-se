@@ -1,29 +1,117 @@
 {
- "updated": "2026-12-04T08:17+00:00",
+ "updated": "2026-12-04T17:56+00:00",
  "items": [
   {
-   "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-   "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-   "source": "BleepingComputer",
+   "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
+   "url": "https://therecord.media/artificial-intelligence-doj-regulation",
+   "source": "The Record",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-04T07:37+00:00"
+   "date": "2026-12-04T17:30+00:00"
   },
   {
-   "title": "Så övertygar du finanschefen om investeringar i cybersäkerhet",
-   "url": "https://computersweden.se/article/4256141/sa-har-overtygar-du-din-ekonomichef-om-avkastningen-pa-investeringar-i-cybersakerhet.html",
+   "title": "DoorDash says AI tools used to steal user data",
+   "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-04T16:47+00:00"
+  },
+  {
+   "title": "AI-styrning måste bli en ledningsfråga",
+   "url": "https://computersweden.se/article/4256778/ai-styrning-maste-bli-en-ledningsfraga.html",
    "source": "Computer Sweden",
    "lang": "sv",
    "topic": "it",
-   "date": "2026-12-04T04:03+00:00"
+   "date": "2026-12-04T15:25+00:00"
   },
   {
-   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-   "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+   "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+   "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
    "source": "BleepingComputer",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-04T01:08+00:00"
+   "date": "2026-12-04T15:00+00:00"
+  },
+  {
+   "title": "Texas investigating cyberattack on state environmental agency",
+   "url": "https://therecord.media/texas-cyberattack-environmental-outage",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-04T15:00+00:00"
+  },
+  {
+   "title": "E-handelns framtid ser avlägsen ut",
+   "url": "https://computersweden.se/article/4256796/e-handelns-framtid-ser-avlagsen-ut.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-04T14:38+00:00"
+  },
+  {
+   "title": "Räkna med dyrare pc och smartphones även nästa år",
+   "url": "https://computersweden.se/article/4256880/rakna-med-dyrare-pc-och-smartphones-aven-nasta-ar.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-04T14:36+00:00"
+  },
+  {
+   "title": "Europeiska AI-datacenter kan skapa lika mycket utsläpp som hela Belgien",
+   "url": "https://computersweden.se/article/4256883/europeiska-ai-datacenter-kan-skapa-lika-mycket-utslapp-som-hela-belgien.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-04T14:34+00:00"
+  },
+  {
+   "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-04T14:15+00:00"
+  },
+  {
+   "title": "Polish public health institute restricts IT access after cyber incident",
+   "url": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-04T14:13+00:00"
+  },
+  {
+   "title": "OpenEMR healthcare software bugs exploited for credential theft",
+   "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-04T13:05+00:00"
+  },
+  {
+   "title": "Hackers now exploiting critical Veeam flaws patched in August",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-04T10:50+00:00"
+  },
+  {
+   "title": "Here’s how AI is hijacking the drug industry from the inside",
+   "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-04T10:00+00:00"
+  },
+  {
+   "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+   "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-04T10:00+00:00"
   },
   {
    "title": "The NSA's six steps to prepare for post-quantum cryptography",
@@ -34,30 +122,6 @@
    "date": "2026-12-03T22:46+00:00"
   },
   {
-   "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-   "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-03T22:14+00:00"
-  },
-  {
-   "title": "American Bar Association battles AI-powered cyberattack",
-   "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-03T21:39+00:00"
-  },
-  {
-   "title": "European Commission: Meta likely broke the law by allowing scam ads",
-   "url": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-03T20:18+00:00"
-  },
-  {
    "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
    "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
    "source": "Ars Technica",
@@ -66,60 +130,12 @@
    "date": "2026-12-03T19:28+00:00"
   },
   {
-   "title": "Port of Rotterdam investigating theft of employee data",
-   "url": "https://therecord.media/rotterdam-port-cyberattack-data",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-03T17:45+00:00"
-  },
-  {
-   "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
-   "url": "https://therecord.media/france-cyberattack-bred-breach",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-03T16:15+00:00"
-  },
-  {
    "title": "Uppdatering från NCSC gällande kvantsäker kryptografi",
    "url": "https://www.cert.se/2026/12/uppdatering-fran-ncsc-gallande-kvantsakerkryptografi.html",
    "source": "CERT-SE",
    "lang": "sv",
    "topic": "sec",
    "date": "2026-12-03T15:29+00:00"
-  },
-  {
-   "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
-   "url": "https://therecord.media/uk-cryptography-cyber-encryption",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-03T15:15+00:00"
-  },
-  {
-   "title": "Svenska kraftnät pausar nya datacenter",
-   "url": "https://computersweden.se/article/4256289/svenska-kraftnat-pausar-nya-datacenter.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-03T14:28+00:00"
-  },
-  {
-   "title": "Techjättar larmar: inför kvantsäker kryptering snarast",
-   "url": "https://computersweden.se/article/4256172/techjattar-larmar-infor-kvantsaker-kryptering-snarast.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-03T14:26+00:00"
-  },
-  {
-   "title": "Storbritannien inför förbud mot att betala ransomware-krav",
-   "url": "https://computersweden.se/article/4256303/storbritannien-infor-forbud-mot-att-betala-ransomware-krav.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-03T14:26+00:00"
   },
   {
    "title": "How renewables can work together for cheaper power",
@@ -176,22 +192,6 @@
    "lang": "en",
    "topic": "it",
    "date": "2026-11-30T23:29+00:00"
-  },
-  {
-   "title": "Amazon takes another shot at productivity software, this time with AI agents",
-   "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-   "source": "Ars Technica",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-11-30T20:13+00:00"
-  },
-  {
-   "title": "AI-assisterade cyberangrepp och vikten av grundläggande cybersäkerhetsarbete",
-   "url": "https://www.cert.se/2026/11/AI-assisterade-cyberangrepp-och-vikten-av-grundlaggande-cybersakerhetsarbete.html",
-   "source": "CERT-SE",
-   "lang": "sv",
-   "topic": "sec",
-   "date": "2026-11-30T08:00+00:00"
   }
  ]
 }
