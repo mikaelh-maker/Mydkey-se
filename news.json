@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-04T17:56+00:00",
+ "updated": "2026-12-05T02:54+00:00",
  "items": [
+  {
+   "title": "G.SKILL website hacked to distribute malware in software downloads",
+   "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-04T21:56+00:00"
+  },
+  {
+   "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+   "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-04T21:00+00:00"
+  },
+  {
+   "title": "Chrome will stop trusting popular HTTPS certificates in March",
+   "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+   "source": "Ars Technica",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-04T20:09+00:00"
+  },
+  {
+   "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-04T19:18+00:00"
+  },
+  {
+   "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+   "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-04T18:09+00:00"
+  },
   {
    "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
    "url": "https://therecord.media/artificial-intelligence-doj-regulation",
@@ -64,38 +104,6 @@
    "lang": "sv",
    "topic": "it",
    "date": "2026-12-04T14:34+00:00"
-  },
-  {
-   "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-04T14:15+00:00"
-  },
-  {
-   "title": "Polish public health institute restricts IT access after cyber incident",
-   "url": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-04T14:13+00:00"
-  },
-  {
-   "title": "OpenEMR healthcare software bugs exploited for credential theft",
-   "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-04T13:05+00:00"
-  },
-  {
-   "title": "Hackers now exploiting critical Veeam flaws patched in August",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-04T10:50+00:00"
   },
   {
    "title": "Here’s how AI is hijacking the drug industry from the inside",
@@ -184,14 +192,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-01T12:00+00:00"
-  },
-  {
-   "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
-   "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
-   "source": "Ars Technica",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-11-30T23:29+00:00"
   }
  ]
 }
