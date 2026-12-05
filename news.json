@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-05T02:54+00:00",
+ "updated": "2026-12-05T14:20+00:00",
  "items": [
+  {
+   "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+   "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-05T14:10+00:00"
+  },
   {
    "title": "G.SKILL website hacked to distribute malware in software downloads",
    "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
@@ -64,14 +72,6 @@
    "lang": "sv",
    "topic": "it",
    "date": "2026-12-04T15:25+00:00"
-  },
-  {
-   "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-   "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-04T15:00+00:00"
   },
   {
    "title": "Texas investigating cyberattack on state environmental agency",
