@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:15+00:00",
+ "updated": "2026-12-06T14:24+00:00",
  "items": [
   {
    "title": "Mixpanel discloses new security breach impacting customers",
@@ -34,6 +34,14 @@
    "date": "2026-12-05T14:10+00:00"
   },
   {
+   "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+   "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-04T21:00+00:00"
+  },
+  {
    "title": "Chrome will stop trusting popular HTTPS certificates in March",
    "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
    "source": "Ars Technica",
@@ -42,12 +50,36 @@
    "date": "2026-12-04T20:09+00:00"
   },
   {
+   "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
+   "url": "https://therecord.media/artificial-intelligence-doj-regulation",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-04T17:30+00:00"
+  },
+  {
+   "title": "DoorDash says AI tools used to steal user data",
+   "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-04T16:47+00:00"
+  },
+  {
    "title": "AI-styrning måste bli en ledningsfråga",
    "url": "https://computersweden.se/article/4256778/ai-styrning-maste-bli-en-ledningsfraga.html",
    "source": "Computer Sweden",
    "lang": "sv",
    "topic": "it",
    "date": "2026-12-04T15:25+00:00"
+  },
+  {
+   "title": "Texas investigating cyberattack on state environmental agency",
+   "url": "https://therecord.media/texas-cyberattack-environmental-outage",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-04T15:00+00:00"
   },
   {
    "title": "E-handelns framtid ser avlägsen ut",
@@ -160,30 +192,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-01T12:00+00:00"
-  },
-  {
-   "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
-   "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
-   "source": "Ars Technica",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-11-30T23:29+00:00"
-  },
-  {
-   "title": "Amazon takes another shot at productivity software, this time with AI agents",
-   "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-   "source": "Ars Technica",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-11-30T20:13+00:00"
-  },
-  {
-   "title": "AI-assisterade cyberangrepp och vikten av grundläggande cybersäkerhetsarbete",
-   "url": "https://www.cert.se/2026/11/AI-assisterade-cyberangrepp-och-vikten-av-grundlaggande-cybersakerhetsarbete.html",
-   "source": "CERT-SE",
-   "lang": "sv",
-   "topic": "sec",
-   "date": "2026-11-30T08:00+00:00"
   }
  ]
 }
