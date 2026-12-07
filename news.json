@@ -1,45 +1,109 @@
 {
- "updated": "2026-12-06T23:20+00:00",
+ "updated": "2026-12-07T16:58+00:00",
  "items": [
   {
-   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-   "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-06T21:27+00:00"
-  },
-  {
-   "title": "Liberty Mutual investigates data breach after hackers email customers",
-   "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-06T21:01+00:00"
-  },
-  {
-   "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-   "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-06T18:36+00:00"
-  },
-  {
-   "title": "FBI urges automated defenses against AI-powered cyberattacks",
-   "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-06T17:23+00:00"
-  },
-  {
-   "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
-   "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+   "title": "UN Refugee Agency says 660,000 impacted by data breach",
+   "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
    "source": "The Record",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-04T21:00+00:00"
+   "date": "2026-12-07T16:22+00:00"
+  },
+  {
+   "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+   "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-07T15:00+00:00"
+  },
+  {
+   "title": "DoorDash hack allegedly exposed 274 million email addresses",
+   "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-07T14:51+00:00"
+  },
+  {
+   "title": "USA kan begränsa AI-forskning om kryptografi",
+   "url": "https://computersweden.se/article/4257355/usa-kan-begransa-ai-forskning-om-kryptografi.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-07T14:39+00:00"
+  },
+  {
+   "title": "Uppgifter: EU ska utreda Anthropic och Open AI efter agent-incidenter",
+   "url": "https://computersweden.se/article/4257395/uppgifter-eu-ska-utreda-anthropic-och-open-ai-efter-agent-incidenter.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-07T14:38+00:00"
+  },
+  {
+   "title": "Microsoft varnar för kritisk sårbarhet i Exchange Server",
+   "url": "https://computersweden.se/article/4257416/microsoft-varnar-for-kritisk-sarbarhet-i-exchange-server.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-07T14:37+00:00"
+  },
+  {
+   "title": "Greece takes tax portal offline amid investigation into cyberattack",
+   "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-07T14:32+00:00"
+  },
+  {
+   "title": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
+   "url": "https://therecord.media/reddit-online-safety-uk-fine",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-07T14:30+00:00"
+  },
+  {
+   "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+   "url": "https://therecord.media/lg-energy-cyberattack-factories",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-07T13:00+00:00"
+  },
+  {
+   "title": "TeamViewer urges customers to patch max severity RCE chain",
+   "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-07T12:21+00:00"
+  },
+  {
+   "title": "Open AI och Anthropic: Sårbarheter i kryptering inget omedelbart hot",
+   "url": "https://computersweden.se/article/4257295/open-ai-och-anthropic-sarbarheter-i-kryptering-inget-omedelbart-hot.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-07T12:12+00:00"
+  },
+  {
+   "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+   "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-07T11:21+00:00"
+  },
+  {
+   "title": "NRG Energy discloses data breach exposing customer information",
+   "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-07T11:18+00:00"
   },
   {
    "title": "Chrome will stop trusting popular HTTPS certificates in March",
@@ -48,62 +112,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-04T20:09+00:00"
-  },
-  {
-   "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
-   "url": "https://therecord.media/artificial-intelligence-doj-regulation",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-04T17:30+00:00"
-  },
-  {
-   "title": "DoorDash says AI tools used to steal user data",
-   "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-04T16:47+00:00"
-  },
-  {
-   "title": "AI-styrning måste bli en ledningsfråga",
-   "url": "https://computersweden.se/article/4256778/ai-styrning-maste-bli-en-ledningsfraga.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-04T15:25+00:00"
-  },
-  {
-   "title": "Texas investigating cyberattack on state environmental agency",
-   "url": "https://therecord.media/texas-cyberattack-environmental-outage",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-04T15:00+00:00"
-  },
-  {
-   "title": "E-handelns framtid ser avlägsen ut",
-   "url": "https://computersweden.se/article/4256796/e-handelns-framtid-ser-avlagsen-ut.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-04T14:38+00:00"
-  },
-  {
-   "title": "Räkna med dyrare pc och smartphones även nästa år",
-   "url": "https://computersweden.se/article/4256880/rakna-med-dyrare-pc-och-smartphones-aven-nasta-ar.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-04T14:36+00:00"
-  },
-  {
-   "title": "Europeiska AI-datacenter kan skapa lika mycket utsläpp som hela Belgien",
-   "url": "https://computersweden.se/article/4256883/europeiska-ai-datacenter-kan-skapa-lika-mycket-utslapp-som-hela-belgien.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-04T14:34+00:00"
   },
   {
    "title": "Here’s how AI is hijacking the drug industry from the inside",
@@ -168,14 +176,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-02T12:00+00:00"
-  },
-  {
-   "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-   "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-02T10:00+00:00"
   },
   {
    "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
