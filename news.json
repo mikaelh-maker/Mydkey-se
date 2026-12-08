@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-07T16:58+00:00",
+ "updated": "2026-12-08T05:40+00:00",
  "items": [
+  {
+   "title": "Vem bär ansvaret när AI gör fel på jobbet?",
+   "url": "https://computersweden.se/article/4257270/vem-bar-ansvaret-nar-ai-begar-misstag-pa-arbetsplatsen.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-08T04:00+00:00"
+  },
+  {
+   "title": "AARP takes systems offline over AI-related security concerns",
+   "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-08T01:25+00:00"
+  },
+  {
+   "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-07T22:32+00:00"
+  },
+  {
+   "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-07T22:15+00:00"
+  },
+  {
+   "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
+   "url": "https://therecord.media/australia-under-16-social-media-ban-meta",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-07T20:44+00:00"
+  },
+  {
+   "title": "LG Energy Solution cyberattack disrupts global production",
+   "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-07T20:30+00:00"
+  },
+  {
+   "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+   "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-07T18:28+00:00"
+  },
   {
    "title": "UN Refugee Agency says 660,000 impacted by data breach",
    "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
@@ -8,22 +64,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-07T16:22+00:00"
-  },
-  {
-   "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
-   "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-07T15:00+00:00"
-  },
-  {
-   "title": "DoorDash hack allegedly exposed 274 million email addresses",
-   "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-07T14:51+00:00"
   },
   {
    "title": "USA kan begränsa AI-forskning om kryptografi",
@@ -66,44 +106,12 @@
    "date": "2026-12-07T14:30+00:00"
   },
   {
-   "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
-   "url": "https://therecord.media/lg-energy-cyberattack-factories",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-07T13:00+00:00"
-  },
-  {
-   "title": "TeamViewer urges customers to patch max severity RCE chain",
-   "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-07T12:21+00:00"
-  },
-  {
-   "title": "Open AI och Anthropic: Sårbarheter i kryptering inget omedelbart hot",
-   "url": "https://computersweden.se/article/4257295/open-ai-och-anthropic-sarbarheter-i-kryptering-inget-omedelbart-hot.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-07T12:12+00:00"
-  },
-  {
    "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
    "source": "MIT Technology Review",
    "lang": "en",
    "topic": "it",
    "date": "2026-12-07T11:21+00:00"
-  },
-  {
-   "title": "NRG Energy discloses data breach exposing customer information",
-   "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-07T11:18+00:00"
   },
   {
    "title": "Chrome will stop trusting popular HTTPS certificates in March",
@@ -152,14 +160,6 @@
    "lang": "sv",
    "topic": "sec",
    "date": "2026-12-03T15:29+00:00"
-  },
-  {
-   "title": "How renewables can work together for cheaper power",
-   "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-02T17:01+00:00"
   },
   {
    "title": "Lawmakers Probe Data Security at ID Verification Firms",
