@@ -1,53 +1,141 @@
 {
- "updated": "2026-12-08T05:40+00:00",
+ "updated": "2026-12-08T21:21+00:00",
  "items": [
   {
-   "title": "Vem bär ansvaret när AI gör fel på jobbet?",
-   "url": "https://computersweden.se/article/4257270/vem-bar-ansvaret-nar-ai-begar-misstag-pa-arbetsplatsen.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-08T04:00+00:00"
-  },
-  {
-   "title": "AARP takes systems offline over AI-related security concerns",
-   "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+   "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+   "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
    "source": "BleepingComputer",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-08T01:25+00:00"
+   "date": "2026-12-08T20:55+00:00"
   },
   {
-   "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+   "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
    "source": "BleepingComputer",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-07T22:32+00:00"
+   "date": "2026-12-08T19:55+00:00"
   },
   {
-   "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+   "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+   "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+   "source": "Ars Technica",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-08T19:44+00:00"
+  },
+  {
+   "title": "Texas Workforce Commission down for days amid account hijack reports",
+   "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
    "source": "BleepingComputer",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-07T22:15+00:00"
+   "date": "2026-12-08T19:34+00:00"
   },
   {
-   "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
-   "url": "https://therecord.media/australia-under-16-social-media-ban-meta",
+   "title": "Major cyber info-sharing law would get a brief reprieve under House spending bill",
+   "url": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
    "source": "The Record",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-07T20:44+00:00"
+   "date": "2026-12-08T19:23+00:00"
   },
   {
-   "title": "LG Energy Solution cyberattack disrupts global production",
-   "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+   "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
    "source": "BleepingComputer",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-07T20:30+00:00"
+   "date": "2026-12-08T19:03+00:00"
+  },
+  {
+   "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
+   "url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-08T18:08+00:00"
+  },
+  {
+   "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+   "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-08T17:00+00:00"
+  },
+  {
+   "title": "Energy Systems for the Future",
+   "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-08T15:54+00:00"
+  },
+  {
+   "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
+   "url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-08T15:45+00:00"
+  },
+  {
+   "title": "California lawmakers push aggressive new AI safety legislation",
+   "url": "https://therecord.media/california-lawmakers-push-ai-safety-legislation",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-08T15:08+00:00"
+  },
+  {
+   "title": "Microsoft: ”AI håller på att glida ur vår kontroll”",
+   "url": "https://computersweden.se/article/4257961/microsoft-ai-haller-pa-att-glida-ur-var-kontroll.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-08T14:33+00:00"
+  },
+  {
+   "title": "Nu smugglas AI-chipp till Kina via Europa",
+   "url": "https://computersweden.se/article/4257974/nu-smugglas-ai-chipp-till-kina-via-europa.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-08T14:32+00:00"
+  },
+  {
+   "title": "AI-jättar vill göra det enklare för företag att byta AI-agenter",
+   "url": "https://computersweden.se/article/4257989/ai-jattar-vill-gora-det-enklare-for-foretag-att-byta-ai-agenter.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-08T14:31+00:00"
+  },
+  {
+   "title": "EU skärper kraven på AWS och Microsoft Azure",
+   "url": "https://computersweden.se/article/4257885/eu-skarper-kraven-pa-aws-och-microsoft-azure.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-08T12:02+00:00"
+  },
+  {
+   "title": "Kritisk sårbarhet i Microsoft Exchange",
+   "url": "https://www.cert.se/2026/12/kritisk-sarbarhet-i-ms-exchange.html",
+   "source": "CERT-SE",
+   "lang": "sv",
+   "topic": "sec",
+   "date": "2026-12-08T09:50+00:00"
+  },
+  {
+   "title": "Why nostalgia and retro tech went mainstream this year",
+   "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-08T09:40+00:00"
   },
   {
    "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
@@ -58,84 +146,12 @@
    "date": "2026-12-07T18:28+00:00"
   },
   {
-   "title": "UN Refugee Agency says 660,000 impacted by data breach",
-   "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-07T16:22+00:00"
-  },
-  {
-   "title": "USA kan begränsa AI-forskning om kryptografi",
-   "url": "https://computersweden.se/article/4257355/usa-kan-begransa-ai-forskning-om-kryptografi.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-07T14:39+00:00"
-  },
-  {
-   "title": "Uppgifter: EU ska utreda Anthropic och Open AI efter agent-incidenter",
-   "url": "https://computersweden.se/article/4257395/uppgifter-eu-ska-utreda-anthropic-och-open-ai-efter-agent-incidenter.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-07T14:38+00:00"
-  },
-  {
-   "title": "Microsoft varnar för kritisk sårbarhet i Exchange Server",
-   "url": "https://computersweden.se/article/4257416/microsoft-varnar-for-kritisk-sarbarhet-i-exchange-server.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-07T14:37+00:00"
-  },
-  {
-   "title": "Greece takes tax portal offline amid investigation into cyberattack",
-   "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-07T14:32+00:00"
-  },
-  {
-   "title": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
-   "url": "https://therecord.media/reddit-online-safety-uk-fine",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-07T14:30+00:00"
-  },
-  {
-   "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-   "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-07T11:21+00:00"
-  },
-  {
    "title": "Chrome will stop trusting popular HTTPS certificates in March",
    "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
    "source": "Ars Technica",
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-04T20:09+00:00"
-  },
-  {
-   "title": "Here’s how AI is hijacking the drug industry from the inside",
-   "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-04T10:00+00:00"
-  },
-  {
-   "title": "Air-breathing engines are in a race for the lowest Earth orbits",
-   "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-04T10:00+00:00"
   },
   {
    "title": "The NSA's six steps to prepare for post-quantum cryptography",
@@ -176,22 +192,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-02T12:00+00:00"
-  },
-  {
-   "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-   "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-   "source": "Ars Technica",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-01T19:17+00:00"
-  },
-  {
-   "title": "NCSC statement on recent post-quantum cryptography research",
-   "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
-   "source": "NCSC UK",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-01T12:00+00:00"
   }
  ]
 }
