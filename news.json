@@ -1,21 +1,149 @@
 {
- "updated": "2026-12-08T21:21+00:00",
+ "updated": "2026-12-09T18:57+00:00",
  "items": [
   {
-   "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
-   "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-   "source": "BleepingComputer",
+   "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
+   "url": "https://therecord.media/texas-bank-cyberattack-ransomware",
+   "source": "The Record",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-08T20:55+00:00"
+   "date": "2026-12-09T17:30+00:00"
   },
   {
-   "title": "Microsoft releases Windows 10 KB5134642 extended security update",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+   "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+   "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
    "source": "BleepingComputer",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-08T19:55+00:00"
+   "date": "2026-12-09T15:52+00:00"
+  },
+  {
+   "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+   "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-09T15:01+00:00"
+  },
+  {
+   "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+   "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-09T14:54+00:00"
+  },
+  {
+   "title": "MISP-SE öppnar dörrarna för privat sektor",
+   "url": "https://www.cert.se/2026/12/misp-oppnar-for-privat-sektor.html",
+   "source": "CERT-SE",
+   "lang": "sv",
+   "topic": "sec",
+   "date": "2026-12-09T14:15+00:00"
+  },
+  {
+   "title": "Avtal klart för Googles AI-datacenter i Torsboda",
+   "url": "https://computersweden.se/article/4258554/avtal-klart-for-googles-ai-datacenter-i-torsboda.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-09T14:13+00:00"
+  },
+  {
+   "title": "Varannan tycker att AI är användbart på jobbet",
+   "url": "https://computersweden.se/article/4258524/varannan-tycker-att-ai-ar-anvandbart-pa-jobbet.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-09T14:12+00:00"
+  },
+  {
+   "title": "Outlook Classic-användare slipper påtvingad övergång till nya Outlook",
+   "url": "https://computersweden.se/article/4258533/outlook-classic-anvandare-slipper-patvingad-overgang-till-nya-outlook.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-09T14:12+00:00"
+  },
+  {
+   "title": "Kodak återupplivar mikrofilm som analogt alternativ till digital datalagring",
+   "url": "https://computersweden.se/article/4258542/kodak-aterupplivar-mikrofilm-som-analogt-alternativ-till-digital-datalagring.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-09T14:11+00:00"
+  },
+  {
+   "title": "Japanese opposition party discloses data breach affecting hundreds of members",
+   "url": "https://therecord.media/japan-cyberattack-political-party",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-09T13:45+00:00"
+  },
+  {
+   "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
+   "url": "https://therecord.media/china-anthropic-mythos-kimi",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-09T13:00+00:00"
+  },
+  {
+   "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+   "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+   "source": "NCSC UK",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-09T12:00+00:00"
+  },
+  {
+   "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-09T11:56+00:00"
+  },
+  {
+   "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+   "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-09T11:00+00:00"
+  },
+  {
+   "title": "Patchtisdag december 2026",
+   "url": "https://www.cert.se/2026/12/patchtisdag-december-2026.html",
+   "source": "CERT-SE",
+   "lang": "sv",
+   "topic": "sec",
+   "date": "2026-12-09T09:10+00:00"
+  },
+  {
+   "title": "BM26-004 Sårbarheter i Microsoft-produkter",
+   "url": "https://www.cert.se/2026/12/sarbarheter-i-microsoft.html",
+   "source": "CERT-SE",
+   "lang": "sv",
+   "topic": "sec",
+   "date": "2026-12-09T08:50+00:00"
+  },
+  {
+   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+   "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+   "source": "Krebs on Security",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-09T00:42+00:00"
+  },
+  {
+   "title": "UK launches long-delayed National Cyber Action Plan",
+   "url": "https://therecord.media/uk-national-cyber-action-plan",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-09T00:00+00:00"
   },
   {
    "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
@@ -24,38 +152,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-08T19:44+00:00"
-  },
-  {
-   "title": "Texas Workforce Commission down for days amid account hijack reports",
-   "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-08T19:34+00:00"
-  },
-  {
-   "title": "Major cyber info-sharing law would get a brief reprieve under House spending bill",
-   "url": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-08T19:23+00:00"
-  },
-  {
-   "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-08T19:03+00:00"
-  },
-  {
-   "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
-   "url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-08T18:08+00:00"
   },
   {
    "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
@@ -74,54 +170,6 @@
    "date": "2026-12-08T15:54+00:00"
   },
   {
-   "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
-   "url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-08T15:45+00:00"
-  },
-  {
-   "title": "California lawmakers push aggressive new AI safety legislation",
-   "url": "https://therecord.media/california-lawmakers-push-ai-safety-legislation",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-08T15:08+00:00"
-  },
-  {
-   "title": "Microsoft: ”AI håller på att glida ur vår kontroll”",
-   "url": "https://computersweden.se/article/4257961/microsoft-ai-haller-pa-att-glida-ur-var-kontroll.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-08T14:33+00:00"
-  },
-  {
-   "title": "Nu smugglas AI-chipp till Kina via Europa",
-   "url": "https://computersweden.se/article/4257974/nu-smugglas-ai-chipp-till-kina-via-europa.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-08T14:32+00:00"
-  },
-  {
-   "title": "AI-jättar vill göra det enklare för företag att byta AI-agenter",
-   "url": "https://computersweden.se/article/4257989/ai-jattar-vill-gora-det-enklare-for-foretag-att-byta-ai-agenter.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-08T14:31+00:00"
-  },
-  {
-   "title": "EU skärper kraven på AWS och Microsoft Azure",
-   "url": "https://computersweden.se/article/4257885/eu-skarper-kraven-pa-aws-och-microsoft-azure.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-08T12:02+00:00"
-  },
-  {
    "title": "Kritisk sårbarhet i Microsoft Exchange",
    "url": "https://www.cert.se/2026/12/kritisk-sarbarhet-i-ms-exchange.html",
    "source": "CERT-SE",
@@ -138,60 +186,12 @@
    "date": "2026-12-08T09:40+00:00"
   },
   {
-   "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-   "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-07T18:28+00:00"
-  },
-  {
    "title": "Chrome will stop trusting popular HTTPS certificates in March",
    "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
    "source": "Ars Technica",
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-04T20:09+00:00"
-  },
-  {
-   "title": "The NSA's six steps to prepare for post-quantum cryptography",
-   "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
-   "source": "Ars Technica",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-03T22:46+00:00"
-  },
-  {
-   "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
-   "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
-   "source": "Ars Technica",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-03T19:28+00:00"
-  },
-  {
-   "title": "Uppdatering från NCSC gällande kvantsäker kryptografi",
-   "url": "https://www.cert.se/2026/12/uppdatering-fran-ncsc-gallande-kvantsakerkryptografi.html",
-   "source": "CERT-SE",
-   "lang": "sv",
-   "topic": "sec",
-   "date": "2026-12-03T15:29+00:00"
-  },
-  {
-   "title": "Lawmakers Probe Data Security at ID Verification Firms",
-   "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-   "source": "Krebs on Security",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-02T15:17+00:00"
-  },
-  {
-   "title": "NCSC advises urgent action on migration to post-quantum cryptography",
-   "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
-   "source": "NCSC UK",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-02T12:00+00:00"
   }
  ]
 }
