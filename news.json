@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-09T18:57+00:00",
+ "updated": "2026-12-10T09:34+00:00",
  "items": [
+  {
+   "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-10T08:40+00:00"
+  },
+  {
+   "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+   "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-10T08:01+00:00"
+  },
+  {
+   "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-10T07:35+00:00"
+  },
+  {
+   "title": "Så kan AI ge ALS-sjuka rösten tillbaka",
+   "url": "https://computersweden.se/article/4258396/nar-artificiell-intelligens-underlattar-kommunikationen.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-10T04:00+00:00"
+  },
+  {
+   "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-09T23:05+00:00"
+  },
+  {
+   "title": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
+   "url": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-09T21:32+00:00"
+  },
+  {
+   "title": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
+   "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-09T19:51+00:00"
+  },
+  {
+   "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+   "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+   "source": "Ars Technica",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-09T19:24+00:00"
+  },
   {
    "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
    "url": "https://therecord.media/texas-bank-cyberattack-ransomware",
@@ -8,22 +72,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-09T17:30+00:00"
-  },
-  {
-   "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-   "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-09T15:52+00:00"
-  },
-  {
-   "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-   "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-09T15:01+00:00"
   },
   {
    "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
@@ -66,14 +114,6 @@
    "date": "2026-12-09T14:12+00:00"
   },
   {
-   "title": "Kodak återupplivar mikrofilm som analogt alternativ till digital datalagring",
-   "url": "https://computersweden.se/article/4258542/kodak-aterupplivar-mikrofilm-som-analogt-alternativ-till-digital-datalagring.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-09T14:11+00:00"
-  },
-  {
    "title": "Japanese opposition party discloses data breach affecting hundreds of members",
    "url": "https://therecord.media/japan-cyberattack-political-party",
    "source": "The Record",
@@ -82,36 +122,12 @@
    "date": "2026-12-09T13:45+00:00"
   },
   {
-   "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
-   "url": "https://therecord.media/china-anthropic-mythos-kimi",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-09T13:00+00:00"
-  },
-  {
    "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
    "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
    "source": "NCSC UK",
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-09T12:00+00:00"
-  },
-  {
-   "title": "Microsoft resolves SQL Server issues caused by Windows updates",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-09T11:56+00:00"
-  },
-  {
-   "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-   "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-09T11:00+00:00"
   },
   {
    "title": "Patchtisdag december 2026",
@@ -136,14 +152,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-09T00:42+00:00"
-  },
-  {
-   "title": "UK launches long-delayed National Cyber Action Plan",
-   "url": "https://therecord.media/uk-national-cyber-action-plan",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-09T00:00+00:00"
   },
   {
    "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
@@ -184,14 +192,6 @@
    "lang": "en",
    "topic": "it",
    "date": "2026-12-08T09:40+00:00"
-  },
-  {
-   "title": "Chrome will stop trusting popular HTTPS certificates in March",
-   "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
-   "source": "Ars Technica",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-04T20:09+00:00"
   }
  ]
 }
