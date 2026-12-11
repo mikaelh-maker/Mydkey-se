@@ -1,61 +1,141 @@
 {
- "updated": "2026-12-10T09:34+00:00",
+ "updated": "2026-12-11T06:35+00:00",
  "items": [
   {
-   "title": "Microsoft confirms Bluetooth issues after December Windows updates",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-10T08:40+00:00"
-  },
-  {
-   "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
-   "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-10T08:01+00:00"
-  },
-  {
-   "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-10T07:35+00:00"
-  },
-  {
-   "title": "Så kan AI ge ALS-sjuka rösten tillbaka",
-   "url": "https://computersweden.se/article/4258396/nar-artificiell-intelligens-underlattar-kommunikationen.html",
+   "title": "Sju sätt att få kontroll över AI-kostnaderna",
+   "url": "https://computersweden.se/article/4259059/sju-satt-att-fa-kontroll-over-ai-kostnaderna.html",
    "source": "Computer Sweden",
    "lang": "sv",
    "topic": "it",
-   "date": "2026-12-10T04:00+00:00"
+   "date": "2026-12-11T04:02+00:00"
   },
   {
-   "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+   "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+   "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
    "source": "BleepingComputer",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-09T23:05+00:00"
+   "date": "2026-12-10T23:15+00:00"
   },
   {
-   "title": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
-   "url": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
+   "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-10T22:37+00:00"
+  },
+  {
+   "title": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
+   "url": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
    "source": "The Record",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-09T21:32+00:00"
+   "date": "2026-12-10T22:01+00:00"
   },
   {
-   "title": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
-   "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
+   "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+   "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-10T21:38+00:00"
+  },
+  {
+   "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+   "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+   "source": "Ars Technica",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-10T21:02+00:00"
+  },
+  {
+   "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-10T20:18+00:00"
+  },
+  {
+   "title": "Trump cyber chief nominee vows to address escalating threats, dodges questions about 2020 election",
+   "url": "https://therecord.media/national-cyber-director-trump",
    "source": "The Record",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-09T19:51+00:00"
+   "date": "2026-12-10T18:45+00:00"
+  },
+  {
+   "title": "Raskin demands answers from FBI director over hacks that compromised sensitive data",
+   "url": "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-10T17:09+00:00"
+  },
+  {
+   "title": "Nu bjuds privata aktörer in till statens plattform för hotinformation",
+   "url": "https://computersweden.se/article/4259194/nu-bjuds-privata-aktorer-in-till-statens-plattform-for-hotinformation.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-10T14:35+00:00"
+  },
+  {
+   "title": "Open AI har räknat ut hur mycket el och vatten Chat GPT förbrukar",
+   "url": "https://computersweden.se/article/4259169/open-ai-har-raknat-ut-hur-mycket-el-och-vatten-chat-gpt-forbrukar.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-10T14:30+00:00"
+  },
+  {
+   "title": "Libre Office slår rekord i nedladdningar",
+   "url": "https://computersweden.se/article/4259179/libre-office-slar-rekord-i-nedladdningar.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-10T14:29+00:00"
+  },
+  {
+   "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
+   "url": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-10T14:21+00:00"
+  },
+  {
+   "title": "Kritisk sårbarhet i F5 BIG-IP APM",
+   "url": "https://www.cert.se/2026/12/kritisk-sarbarhet-i-f5.html",
+   "source": "CERT-SE",
+   "lang": "sv",
+   "topic": "sec",
+   "date": "2026-12-10T12:45+00:00"
+  },
+  {
+   "title": "Sårbarhet i Cisco AsyncOS",
+   "url": "https://www.cert.se/2026/12/sarbarhet-i-cisco-asyncos.html",
+   "source": "CERT-SE",
+   "lang": "sv",
+   "topic": "sec",
+   "date": "2026-12-10T12:15+00:00"
+  },
+  {
+   "title": "The EV transition is coming. What happens to gas stations?",
+   "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-10T11:00+00:00"
+  },
+  {
+   "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+   "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-10T10:00+00:00"
   },
   {
    "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
@@ -64,14 +144,6 @@
    "lang": "en",
    "topic": "it",
    "date": "2026-12-09T19:24+00:00"
-  },
-  {
-   "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
-   "url": "https://therecord.media/texas-bank-cyberattack-ransomware",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-09T17:30+00:00"
   },
   {
    "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
@@ -90,38 +162,6 @@
    "date": "2026-12-09T14:15+00:00"
   },
   {
-   "title": "Avtal klart för Googles AI-datacenter i Torsboda",
-   "url": "https://computersweden.se/article/4258554/avtal-klart-for-googles-ai-datacenter-i-torsboda.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-09T14:13+00:00"
-  },
-  {
-   "title": "Varannan tycker att AI är användbart på jobbet",
-   "url": "https://computersweden.se/article/4258524/varannan-tycker-att-ai-ar-anvandbart-pa-jobbet.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-09T14:12+00:00"
-  },
-  {
-   "title": "Outlook Classic-användare slipper påtvingad övergång till nya Outlook",
-   "url": "https://computersweden.se/article/4258533/outlook-classic-anvandare-slipper-patvingad-overgang-till-nya-outlook.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-09T14:12+00:00"
-  },
-  {
-   "title": "Japanese opposition party discloses data breach affecting hundreds of members",
-   "url": "https://therecord.media/japan-cyberattack-political-party",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-09T13:45+00:00"
-  },
-  {
    "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
    "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
    "source": "NCSC UK",
@@ -138,14 +178,6 @@
    "date": "2026-12-09T09:10+00:00"
   },
   {
-   "title": "BM26-004 Sårbarheter i Microsoft-produkter",
-   "url": "https://www.cert.se/2026/12/sarbarheter-i-microsoft.html",
-   "source": "CERT-SE",
-   "lang": "sv",
-   "topic": "sec",
-   "date": "2026-12-09T08:50+00:00"
-  },
-  {
    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
    "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
    "source": "Krebs on Security",
@@ -160,38 +192,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-08T19:44+00:00"
-  },
-  {
-   "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-   "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-08T17:00+00:00"
-  },
-  {
-   "title": "Energy Systems for the Future",
-   "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-08T15:54+00:00"
-  },
-  {
-   "title": "Kritisk sårbarhet i Microsoft Exchange",
-   "url": "https://www.cert.se/2026/12/kritisk-sarbarhet-i-ms-exchange.html",
-   "source": "CERT-SE",
-   "lang": "sv",
-   "topic": "sec",
-   "date": "2026-12-08T09:50+00:00"
-  },
-  {
-   "title": "Why nostalgia and retro tech went mainstream this year",
-   "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-08T09:40+00:00"
   }
  ]
 }
