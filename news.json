@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-12T02:27+00:00",
+ "updated": "2026-12-12T20:43+00:00",
  "items": [
+  {
+   "title": "EVE Online data breach exposes players' real-world identities",
+   "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-12T17:50+00:00"
+  },
+  {
+   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-12T15:16+00:00"
+  },
+  {
+   "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+   "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-12T14:10+00:00"
+  },
   {
    "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
    "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
@@ -42,36 +66,12 @@
    "date": "2026-12-11T19:44+00:00"
   },
   {
-   "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-   "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-11T19:28+00:00"
-  },
-  {
    "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
    "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
    "source": "The Record",
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-11T18:55+00:00"
-  },
-  {
-   "title": "Czech government shuts down IT systems to contain cyberattack",
-   "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-11T18:20+00:00"
-  },
-  {
-   "title": "Unpatched critical orjson Python library flaws allow code execution",
-   "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-11T17:48+00:00"
   },
   {
    "title": "Viskleken kring kryptering irriterar – men jobbet måste göras",
