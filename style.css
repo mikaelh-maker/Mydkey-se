@@ -245,7 +245,8 @@ html:not(.js) .areas__nav { display: none; }
 .faq details[open] summary::after { content: "–"; }
 .faq details p { margin: 0 0 18px; }
 .related { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
-.related a { display: block; padding: 16px 18px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; color: #fff; font-weight: 600; text-decoration: none; transition: border-color 0.15s ease, transform 0.15s ease; }
+.related li { display: flex; }
+.related a { display: block; flex: 1; text-wrap: balance; padding: 16px 18px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; color: #fff; font-weight: 600; text-decoration: none; transition: border-color 0.15s ease, transform 0.15s ease; }
 .related a::after { content: " →"; color: var(--cyan); }
 .related a:hover { border-color: var(--cyan); transform: translateY(-1px); }
 
