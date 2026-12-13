@@ -70,4 +70,14 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://mydkey.se/en/video-surveillance.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mydkey.se/kameraovervakning.html"/>
   </url>
+  <url><loc>https://mydkey.se/nis2-projektering.html</loc><lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydkey.se/nis2-projektering.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydkey.se/en/nis2-implementation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydkey.se/nis2-projektering.html"/>
+  </url>
+  <url><loc>https://mydkey.se/en/nis2-implementation.html</loc><lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydkey.se/nis2-projektering.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydkey.se/en/nis2-implementation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydkey.se/nis2-projektering.html"/>
+  </url>
 </urlset>

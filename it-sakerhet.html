@@ -25,7 +25,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@graph": [{"@type": "Service", "@id": "https://mydkey.se/it-sakerhet.html#service", "name": "IT-säkerhet för företag", "serviceType": "IT-säkerhet", "description": "IT-säkerhet för företag i Stockholm och hela Sverige: säkerhetsgenomgång, prioriterad åtgärdslista, MFA, e-postskydd (DMARC) och stöd vid incidenter.", "url": "https://mydkey.se/it-sakerhet.html", "inLanguage": "sv", "provider": {"@id": "https://mydkey.se/#org"}, "areaServed": [{"@type": "City", "name": "Stockholm"}, {"@type": "Country", "name": "Sverige"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://mydkey.se/"}, {"@type": "ListItem", "position": 2, "name": "IT-säkerhet", "item": "https://mydkey.se/it-sakerhet.html"}]}, {"@type": "FAQPage", "inLanguage": "sv", "mainEntity": [{"@type": "Question", "name": "Vad är DMARC, och behöver vårt företag det?", "acceptedAnswer": {"@type": "Answer", "text": "SPF, DKIM och DMARC är inställningar för er e-postdomän som gör det svårare för någon annan att skicka mejl i ert namn. Alla företag som använder e-post har nytta av dem, och det går att kontrollera på några minuter."}}, {"@type": "Question", "name": "Var ska vi börja om vi inte har gjort något alls?", "acceptedAnswer": {"@type": "Answer", "text": "Börja med flerfaktorsinloggning för e-post och administratörer, en testad backup och en rutin för att bekräfta betalningar per telefon. Säkerhetskontrollen på startsidan ger en första bild på två minuter."}}, {"@type": "Question", "name": "Kan du hjälpa till om vi redan har drabbats av ett intrång?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Jag har erfarenhet av att hantera säkerhetsincidenter skarpt och kan stötta med att begränsa skadan, återställa och ta fram rutiner så att det inte händer igen."}}]}]}
+  {"@context": "https://schema.org", "@graph": [{"@type": "Service", "@id": "https://mydkey.se/it-sakerhet.html#service", "name": "IT-säkerhet för företag", "serviceType": "IT-säkerhet", "description": "IT-säkerhet för företag i Stockholm och hela Sverige: säkerhetsgenomgång, prioriterad åtgärdslista, MFA, e-postskydd (DMARC) och stöd vid incidenter.", "url": "https://mydkey.se/it-sakerhet.html", "inLanguage": "sv", "provider": {"@id": "https://mydkey.se/#org"}, "areaServed": [{"@type": "City", "name": "Stockholm"}, {"@type": "Country", "name": "Sverige"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://mydkey.se/"}, {"@type": "ListItem", "position": 2, "name": "IT-säkerhet", "item": "https://mydkey.se/it-sakerhet.html"}]}, {"@type": "FAQPage", "inLanguage": "sv", "mainEntity": [{"@type": "Question", "name": "Berörs vi av NIS2, och vad kostar det att komma igång?", "acceptedAnswer": {"@type": "Answer", "text": "Det beror på bransch, storlek och vad ni levererar till andra. Börja med en kort kartläggning, så får ni svar på om ni omfattas och en gapanalys som visar vad som saknas."}}, {"@type": "Question", "name": "Vad är DMARC, och behöver vårt företag det?", "acceptedAnswer": {"@type": "Answer", "text": "SPF, DKIM och DMARC är inställningar för er e-postdomän som gör det svårare för någon annan att skicka mejl i ert namn. Alla företag som använder e-post har nytta av dem, och det går att kontrollera på några minuter."}}, {"@type": "Question", "name": "Var ska vi börja om vi inte har gjort något alls?", "acceptedAnswer": {"@type": "Answer", "text": "Börja med flerfaktorsinloggning för e-post och administratörer, en testad backup och en rutin för att bekräfta betalningar per telefon. Säkerhetskontrollen på startsidan ger en första bild på två minuter."}}, {"@type": "Question", "name": "Kan du hjälpa till om vi redan har drabbats av ett intrång?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Jag har erfarenhet av att hantera säkerhetsincidenter skarpt och kan stötta med att begränsa skadan, återställa och ta fram rutiner så att det inte händer igen."}}]}]}
   </script>
   <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="style.css?v=eb7d6d13">
@@ -97,6 +97,7 @@
             <li>Säkerhetsgenomgång med en tydlig åtgärdslista i prioritetsordning</li>
             <li>E-postsäkerhet: skydd mot förfalskning och phishing (SPF, DKIM, DMARC)</li>
             <li>Skydd av identiteter, enheter och moln, bland annat med Microsoft Defender</li>
+            <li><a href="nis2-projektering.html">NIS2-projektering: kartläggning, gapanalys, åtgärdsplan och projektledning av genomförandet</a></li>
             <li>Incidenthantering: rutiner och stöd när något har hänt</li>
             <li>Korta, praktiska genomgångar för medarbetare och ledning</li>
           </ul>
@@ -112,10 +113,20 @@
       </div>
     </section>
 
+    <section class="section">
+      <div class="wrap narrow" id="nis2">
+        <p class="eyebrow">Ny tjänst</p>
+        <h2>NIS2-projektering</h2>
+        <p class="section__intro">NIS2 (i Sverige cybersäkerhetslagen) ställer krav på säkerhetsarbetet hos många medelstora och stora verksamheter, och i förlängningen på deras leverantörer. Jag hjälper till med kartläggning, gapanalys, åtgärdsplan och projektledning av genomförandet.</p>
+        <p><a class="btn btn--ghost" href="nis2-projektering.html">Läs mer om NIS2-projektering <span aria-hidden="true">→</span></a></p>
+      </div>
+    </section>
+
     <section class="section section--alt">
       <div class="wrap narrow">
         <h2>Vanliga frågor</h2>
         <div class="faq">
+          <details><summary>Berörs vi av NIS2, och vad kostar det att komma igång?</summary><p>Det beror på bransch, storlek och vad ni levererar till andra. Börja med en kort kartläggning, så får ni svar på om ni omfattas och en gapanalys som visar vad som saknas. Skriv några rader om verksamheten, så återkommer jag med förslag på upplägg och pris.</p></details>
           <details><summary>Vad är DMARC, och behöver vårt företag det?</summary><p>SPF, DKIM och DMARC är inställningar för er e-postdomän som gör det svårare för någon annan att skicka mejl i ert namn. Alla företag som använder e-post har nytta av dem, och det går att kontrollera på några minuter.</p></details>
           <details><summary>Var ska vi börja om vi inte har gjort något alls?</summary><p>Börja med flerfaktorsinloggning för e-post och administratörer, en testad backup och en rutin för att bekräfta betalningar per telefon. Säkerhetskontrollen på startsidan ger en första bild på två minuter.</p></details>
           <details><summary>Kan du hjälpa till om vi redan har drabbats av ett intrång?</summary><p>Ja. Jag har erfarenhet av att hantera säkerhetsincidenter skarpt och kan stötta med att begränsa skadan, återställa och ta fram rutiner så att det inte händer igen.</p></details>
