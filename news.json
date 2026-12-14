@@ -1,45 +1,125 @@
 {
- "updated": "2026-12-14T00:53+00:00",
+ "updated": "2026-12-14T22:36+00:00",
  "items": [
   {
-   "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-   "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+   "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
    "source": "BleepingComputer",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-13T15:26+00:00"
+   "date": "2026-12-14T21:56+00:00"
   },
   {
-   "title": "EVE Online data breach exposes players' real-world identities",
-   "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+   "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+   "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+   "source": "Ars Technica",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-14T21:38+00:00"
+  },
+  {
+   "title": "Official Windows Mailbird installer compromised to push malware",
+   "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
    "source": "BleepingComputer",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-12T17:50+00:00"
+   "date": "2026-12-14T20:59+00:00"
   },
   {
-   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-12T15:16+00:00"
-  },
-  {
-   "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-   "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-12T14:10+00:00"
-  },
-  {
-   "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
-   "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+   "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
+   "url": "https://therecord.media/ransomware-kazu-morocco-arrest",
    "source": "The Record",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-11T21:22+00:00"
+   "date": "2026-12-14T20:00+00:00"
+  },
+  {
+   "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-14T19:32+00:00"
+  },
+  {
+   "title": "The AI clone economy",
+   "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-14T18:07+00:00"
+  },
+  {
+   "title": "International law enforcement maneuver takes down Akira ransomware gang",
+   "url": "https://therecord.media/akira-ransomware-takedown",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-14T17:09+00:00"
+  },
+  {
+   "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+   "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-14T16:36+00:00"
+  },
+  {
+   "title": "Moscow film school suspends instructor after hackers expose sexual harassment allegations",
+   "url": "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-14T14:45+00:00"
+  },
+  {
+   "title": "EU sanctions Iranian cyber unit over fridge sabotage attacks in France",
+   "url": "https://therecord.media/iran-cyberattacks-france-eu",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-14T14:30+00:00"
+  },
+  {
+   "title": "Stort polistillslag mot Tieto-hackarna",
+   "url": "https://computersweden.se/article/4260454/stort-polistillslag-mot-tieto-hackarna.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-14T14:27+00:00"
+  },
+  {
+   "title": "Attackerande AI-agenter kan stoppas av – Tetris",
+   "url": "https://computersweden.se/article/4260415/attackerande-ai-agenter-kan-stoppas-av-tetris.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-14T14:26+00:00"
+  },
+  {
+   "title": "Volkswagen ska börja utveckla egna systemkretsar",
+   "url": "https://computersweden.se/article/4260436/volkswagen-ska-borja-utveckla-egna-systemkretsar.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-14T14:25+00:00"
+  },
+  {
+   "title": "AI har tredubblat Wikimedia Foundations hårdvarukostnader på ett år",
+   "url": "https://computersweden.se/article/4260448/ai-har-tredubblat-wikimedia-foundations-hardvarukostnader-pa-ett-ar.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-14T14:24+00:00"
+  },
+  {
+   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-14T10:00+00:00"
   },
   {
    "title": "VMware now requires “entitlement-verified logins” to access support articles",
@@ -48,62 +128,6 @@
    "lang": "en",
    "topic": "it",
    "date": "2026-12-11T21:21+00:00"
-  },
-  {
-   "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
-   "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-11T21:02+00:00"
-  },
-  {
-   "title": "Think tank rejects idea of Cyber Force, saying it would ‘create new seams’",
-   "url": "https://therecord.media/nasem-report-rejects-idea-cyber-force",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-11T19:44+00:00"
-  },
-  {
-   "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
-   "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-11T18:55+00:00"
-  },
-  {
-   "title": "Viskleken kring kryptering irriterar – men jobbet måste göras",
-   "url": "https://computersweden.se/article/4259765/viskleken-kring-kryptering-irriterar-men-jobbet-maste-goras.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-11T14:20+00:00"
-  },
-  {
-   "title": "EU vill förbjuda AI-agenter att sparka anställda",
-   "url": "https://computersweden.se/article/4259848/eu-vill-forbjuda-ai-agenter-att-sparka-anstallda.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-11T14:20+00:00"
-  },
-  {
-   "title": "Världsfacket kräver hårdare AI-reglering",
-   "url": "https://computersweden.se/article/4259860/varldsfacket-kraver-hardare-ai-reglering.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-11T14:19+00:00"
-  },
-  {
-   "title": "Anthropic skruvar upp risknivån för AI-katastrof",
-   "url": "https://computersweden.se/article/4259826/anthropic-skruvar-upp-risknivan-for-ai-katastrof.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-11T14:18+00:00"
   },
   {
    "title": "Allvarlig sårbarhet i Microsoft IIS",
@@ -168,30 +192,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-10T21:02+00:00"
-  },
-  {
-   "title": "Kritisk sårbarhet i F5 BIG-IP APM",
-   "url": "https://www.cert.se/2026/12/kritisk-sarbarhet-i-f5.html",
-   "source": "CERT-SE",
-   "lang": "sv",
-   "topic": "sec",
-   "date": "2026-12-10T12:45+00:00"
-  },
-  {
-   "title": "The EV transition is coming. What happens to gas stations?",
-   "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-10T11:00+00:00"
-  },
-  {
-   "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-   "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-10T10:00+00:00"
   }
  ]
 }
