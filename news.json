@@ -1,13 +1,109 @@
 {
- "updated": "2026-12-14T22:36+00:00",
+ "updated": "2026-12-16T01:09+00:00",
  "items": [
   {
-   "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
    "source": "BleepingComputer",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-14T21:56+00:00"
+   "date": "2026-12-15T20:53+00:00"
+  },
+  {
+   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-15T20:00+00:00"
+  },
+  {
+   "title": "Chinese national charged for providing internet services to Myanmar scam compounds",
+   "url": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-15T19:31+00:00"
+  },
+  {
+   "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
+   "url": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-15T18:26+00:00"
+  },
+  {
+   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-15T16:18+00:00"
+  },
+  {
+   "title": "Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions",
+   "url": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-15T16:11+00:00"
+  },
+  {
+   "title": "Trend Micro discloses data breach after NemesIIS attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-15T16:00+00:00"
+  },
+  {
+   "title": "Världsledare varnar: AI-katastrof kan vara veckor bort",
+   "url": "https://computersweden.se/article/4261000/varldsledare-varnar-ai-katastrof-kan-vara-veckor-bort.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-15T14:20+00:00"
+  },
+  {
+   "title": "Teslas system för förarassistans får godkänt i hela EU",
+   "url": "https://computersweden.se/article/4261016/teslas-system-for-forarassistans-far-godkant-i-hela-eu.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-15T14:19+00:00"
+  },
+  {
+   "title": "Ukraine busts call center networks that used deepfakes, dating scams to steal money",
+   "url": "https://therecord.media/ukraine-sbu-operation-against-scam-centers",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-15T14:05+00:00"
+  },
+  {
+   "title": "Apple skjuter upp kontroversiella AI-funktioner",
+   "url": "https://computersweden.se/article/4260895/apple-skjuter-upp-kontroversiella-ai-funktioner.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-15T12:01+00:00"
+  },
+  {
+   "title": "Open AI lanserar Skydive – styr datorn med rösten",
+   "url": "https://computersweden.se/article/4260907/open-ai-lanserar-skydive-styr-datorn-med-rosten.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-15T12:01+00:00"
+  },
+  {
+   "title": "AI taught robots to think. Now they need to learn to move.",
+   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-15T08:24+00:00"
   },
   {
    "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
@@ -18,100 +114,12 @@
    "date": "2026-12-14T21:38+00:00"
   },
   {
-   "title": "Official Windows Mailbird installer compromised to push malware",
-   "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-14T20:59+00:00"
-  },
-  {
-   "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
-   "url": "https://therecord.media/ransomware-kazu-morocco-arrest",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-14T20:00+00:00"
-  },
-  {
-   "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-14T19:32+00:00"
-  },
-  {
-   "title": "The AI clone economy",
+   "title": "We might be easier to clone than we think",
    "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
    "source": "MIT Technology Review",
    "lang": "en",
    "topic": "it",
    "date": "2026-12-14T18:07+00:00"
-  },
-  {
-   "title": "International law enforcement maneuver takes down Akira ransomware gang",
-   "url": "https://therecord.media/akira-ransomware-takedown",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-14T17:09+00:00"
-  },
-  {
-   "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-   "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-14T16:36+00:00"
-  },
-  {
-   "title": "Moscow film school suspends instructor after hackers expose sexual harassment allegations",
-   "url": "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-14T14:45+00:00"
-  },
-  {
-   "title": "EU sanctions Iranian cyber unit over fridge sabotage attacks in France",
-   "url": "https://therecord.media/iran-cyberattacks-france-eu",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-14T14:30+00:00"
-  },
-  {
-   "title": "Stort polistillslag mot Tieto-hackarna",
-   "url": "https://computersweden.se/article/4260454/stort-polistillslag-mot-tieto-hackarna.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-14T14:27+00:00"
-  },
-  {
-   "title": "Attackerande AI-agenter kan stoppas av – Tetris",
-   "url": "https://computersweden.se/article/4260415/attackerande-ai-agenter-kan-stoppas-av-tetris.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-14T14:26+00:00"
-  },
-  {
-   "title": "Volkswagen ska börja utveckla egna systemkretsar",
-   "url": "https://computersweden.se/article/4260436/volkswagen-ska-borja-utveckla-egna-systemkretsar.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-14T14:25+00:00"
-  },
-  {
-   "title": "AI har tredubblat Wikimedia Foundations hårdvarukostnader på ett år",
-   "url": "https://computersweden.se/article/4260448/ai-har-tredubblat-wikimedia-foundations-hardvarukostnader-pa-ett-ar.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-14T14:24+00:00"
   },
   {
    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
@@ -172,14 +180,6 @@
   {
    "title": "Four not-quite-breakthroughs that will shape 2027",
    "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-11T10:00+00:00"
-  },
-  {
-   "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-   "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
    "source": "MIT Technology Review",
    "lang": "en",
    "topic": "it",
