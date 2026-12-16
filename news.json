@@ -1,13 +1,69 @@
 {
- "updated": "2026-12-16T15:57+00:00",
+ "updated": "2026-12-16T23:26+00:00",
  "items": [
   {
-   "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
    "source": "BleepingComputer",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-16T15:28+00:00"
+   "date": "2026-12-16T22:32+00:00"
+  },
+  {
+   "title": "Hostelworld data breach exposes guest bookings, contact details",
+   "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-16T21:37+00:00"
+  },
+  {
+   "title": "Warner plans AI focus as Senate Intel Committee chair",
+   "url": "https://therecord.media/warner-senate-intelligence-ai",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-16T21:00+00:00"
+  },
+  {
+   "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+   "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-16T20:52+00:00"
+  },
+  {
+   "title": "Resy dining reservation service taken offline after security incident",
+   "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-16T20:46+00:00"
+  },
+  {
+   "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
+   "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-16T20:43+00:00"
+  },
+  {
+   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-16T20:42+00:00"
+  },
+  {
+   "title": "States sue AI giants to halt development of new models",
+   "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-16T18:54+00:00"
   },
   {
    "title": "Vägledning för att hantera aktuella sårbarheter i Microsoft-produkter",
@@ -42,36 +98,12 @@
    "date": "2026-12-16T15:03+00:00"
   },
   {
-   "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-   "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-16T15:00+00:00"
-  },
-  {
-   "title": "Czech PM blames years of security failures for Interior Ministry cyberattack",
-   "url": "https://therecord.media/czech-republic-cyberattack-babis",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-16T14:45+00:00"
-  },
-  {
    "title": "Bots have taken over the internet. The data confirms it",
    "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
    "source": "MIT Technology Review",
    "lang": "en",
    "topic": "it",
    "date": "2026-12-16T14:00+00:00"
-  },
-  {
-   "title": "Scottish health board warned twice before hackers stole two decades of patient data",
-   "url": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-16T13:30+00:00"
   },
   {
    "title": "Kraftig ökning av dataintrång under hösten",
@@ -82,44 +114,12 @@
    "date": "2026-12-16T11:32+00:00"
   },
   {
-   "title": "Microsoft confirms self-spreading worm is exploiting NemesIIS flaw",
-   "url": "https://therecord.media/nemesiis-autohunt",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-16T11:02+00:00"
-  },
-  {
-   "title": "Microsoft fixes Windows Hello issues caused by December updates",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-16T10:54+00:00"
-  },
-  {
-   "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
-   "url": "https://therecord.media/trend-micro-nemesiis-breach",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-16T10:32+00:00"
-  },
-  {
    "title": "Introducing AI @ Work",
    "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
    "source": "MIT Technology Review",
    "lang": "en",
    "topic": "it",
    "date": "2026-12-16T10:00+00:00"
-  },
-  {
-   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-   "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-16T09:34+00:00"
   },
   {
    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
