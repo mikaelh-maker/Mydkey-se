@@ -1,101 +1,133 @@
 {
- "updated": "2026-12-16T01:09+00:00",
+ "updated": "2026-12-16T15:57+00:00",
  "items": [
   {
-   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+   "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
    "source": "BleepingComputer",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-15T20:53+00:00"
+   "date": "2026-12-16T15:28+00:00"
   },
   {
-   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+   "title": "Vägledning för att hantera aktuella sårbarheter i Microsoft-produkter",
+   "url": "https://www.cert.se/2026/12/vagledning-for-att-hantera-aktuella-sarbarheter-i-Microsoft-produkter.html",
+   "source": "CERT-SE",
+   "lang": "sv",
+   "topic": "sec",
+   "date": "2026-12-16T15:20+00:00"
+  },
+  {
+   "title": "Minnespriserna förväntas sjunka från 2028",
+   "url": "https://computersweden.se/article/4261791/minnespriserna-forvantas-sjunka-fran-2028.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-16T15:05+00:00"
+  },
+  {
+   "title": "EU vill säkra sällsynta jordartsmetaller från miljoner gamla mobiler",
+   "url": "https://computersweden.se/article/4261724/eu-vill-sakra-sallsynta-jordartsmetaller-fran-miljoner-gamla-mobiler.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-16T15:04+00:00"
+  },
+  {
+   "title": "Microsoft Copilot uppges nu ha över 80 miljoner användare varje vecka",
+   "url": "https://computersweden.se/article/4261767/microsoft-copilot-uppges-nu-ha-over-80-miljoner-anvandare-varje-vecka.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-16T15:03+00:00"
+  },
+  {
+   "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+   "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
    "source": "BleepingComputer",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-15T20:00+00:00"
+   "date": "2026-12-16T15:00+00:00"
   },
   {
-   "title": "Chinese national charged for providing internet services to Myanmar scam compounds",
-   "url": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services",
+   "title": "Czech PM blames years of security failures for Interior Ministry cyberattack",
+   "url": "https://therecord.media/czech-republic-cyberattack-babis",
    "source": "The Record",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-15T19:31+00:00"
+   "date": "2026-12-16T14:45+00:00"
   },
   {
-   "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
-   "url": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
+   "title": "Bots have taken over the internet. The data confirms it",
+   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-16T14:00+00:00"
+  },
+  {
+   "title": "Scottish health board warned twice before hackers stole two decades of patient data",
+   "url": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
    "source": "The Record",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-15T18:26+00:00"
+   "date": "2026-12-16T13:30+00:00"
   },
   {
-   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+   "title": "Kraftig ökning av dataintrång under hösten",
+   "url": "https://computersweden.se/article/4261627/kraftig-okning-av-dataintrang-under-hosten.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-16T11:32+00:00"
+  },
+  {
+   "title": "Microsoft confirms self-spreading worm is exploiting NemesIIS flaw",
+   "url": "https://therecord.media/nemesiis-autohunt",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-16T11:02+00:00"
+  },
+  {
+   "title": "Microsoft fixes Windows Hello issues caused by December updates",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
    "source": "BleepingComputer",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-15T16:18+00:00"
+   "date": "2026-12-16T10:54+00:00"
   },
   {
-   "title": "Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions",
-   "url": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
+   "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
+   "url": "https://therecord.media/trend-micro-nemesiis-breach",
    "source": "The Record",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-15T16:11+00:00"
+   "date": "2026-12-16T10:32+00:00"
   },
   {
-   "title": "Trend Micro discloses data breach after NemesIIS attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+   "title": "Introducing AI @ Work",
+   "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-16T10:00+00:00"
+  },
+  {
+   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
    "source": "BleepingComputer",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-15T16:00+00:00"
+   "date": "2026-12-16T09:34+00:00"
   },
   {
-   "title": "Världsledare varnar: AI-katastrof kan vara veckor bort",
-   "url": "https://computersweden.se/article/4261000/varldsledare-varnar-ai-katastrof-kan-vara-veckor-bort.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-15T14:20+00:00"
-  },
-  {
-   "title": "Teslas system för förarassistans får godkänt i hela EU",
-   "url": "https://computersweden.se/article/4261016/teslas-system-for-forarassistans-far-godkant-i-hela-eu.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-15T14:19+00:00"
-  },
-  {
-   "title": "Ukraine busts call center networks that used deepfakes, dating scams to steal money",
-   "url": "https://therecord.media/ukraine-sbu-operation-against-scam-centers",
-   "source": "The Record",
+   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "source": "Krebs on Security",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-15T14:05+00:00"
-  },
-  {
-   "title": "Apple skjuter upp kontroversiella AI-funktioner",
-   "url": "https://computersweden.se/article/4260895/apple-skjuter-upp-kontroversiella-ai-funktioner.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-15T12:01+00:00"
-  },
-  {
-   "title": "Open AI lanserar Skydive – styr datorn med rösten",
-   "url": "https://computersweden.se/article/4260907/open-ai-lanserar-skydive-styr-datorn-med-rosten.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-15T12:01+00:00"
+   "date": "2026-12-16T03:00+00:00"
   },
   {
    "title": "AI taught robots to think. Now they need to learn to move.",
@@ -120,14 +152,6 @@
    "lang": "en",
    "topic": "it",
    "date": "2026-12-14T18:07+00:00"
-  },
-  {
-   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-14T10:00+00:00"
   },
   {
    "title": "VMware now requires “entitlement-verified logins” to access support articles",
@@ -168,30 +192,6 @@
    "lang": "sv",
    "topic": "sec",
    "date": "2026-12-11T12:10+00:00"
-  },
-  {
-   "title": "The passport data of world leaders was exposed by flaws in border systems",
-   "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
-   "source": "Ars Technica",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-11T11:00+00:00"
-  },
-  {
-   "title": "Four not-quite-breakthroughs that will shape 2027",
-   "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-11T10:00+00:00"
-  },
-  {
-   "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-   "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-   "source": "Ars Technica",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-10T21:02+00:00"
   }
  ]
 }
