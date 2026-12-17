@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-16T23:26+00:00",
+ "updated": "2026-12-17T11:40+00:00",
  "items": [
+  {
+   "title": "IMY vill se förbud mot smarta glasögon",
+   "url": "https://computersweden.se/article/4262392/imy-vill-se-forbud-mot-smarta-glasogon.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-17T11:31+00:00"
+  },
+  {
+   "title": "Uppgifter om 200 000 Coop-kunder kan ha läckt ut",
+   "url": "https://computersweden.se/article/4262406/uppgifter-om-200-000-coop-kunder-kan-ha-lackt-ut.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-17T11:31+00:00"
+  },
+  {
+   "title": "Google släpper Gemini Titanium – AI-modell för cybersäkerhet",
+   "url": "https://computersweden.se/article/4262419/google-slapper-gemini-titanium-ai-modell-for-cybersakerhet.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-17T11:30+00:00"
+  },
+  {
+   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-17T11:19+00:00"
+  },
+  {
+   "title": "Why is the world so worried about China’s control of rare earths?",
+   "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-17T11:00+00:00"
+  },
+  {
+   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+   "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-17T10:00+00:00"
+  },
+  {
+   "title": "Scammers deploy new Android and iOS malware to target victims’ crypto savings",
+   "url": "https://therecord.media/scam-malware-android-ios-ghostbroker-darkswordbroker",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-17T10:00+00:00"
+  },
+  {
+   "title": "BM26-005 Sårbarhet i Ciscos VPN-webbserver",
+   "url": "https://www.cert.se/2026/12/sarbarhet-i-ciscos-vpn-webbserver.html",
+   "source": "CERT-SE",
+   "lang": "sv",
+   "topic": "sec",
+   "date": "2026-12-17T09:50+00:00"
+  },
+  {
+   "title": "These 10 charts show what changed in AI in 2026",
+   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-17T09:40+00:00"
+  },
+  {
+   "title": "It-chefer: Skippa AI-kontextlagret på egen risk",
+   "url": "https://computersweden.se/article/4261602/it-chefer-att-hoppa-over-ai-kontextlagret-sker-pa-egen-risk.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-17T04:02+00:00"
+  },
+  {
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-17T01:34+00:00"
+  },
+  {
+   "title": "Switzerland warns of surge in cyberattacks on its critical infrastructure",
+   "url": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-17T00:00+00:00"
+  },
   {
    "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
    "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
@@ -8,14 +104,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-16T22:32+00:00"
-  },
-  {
-   "title": "Hostelworld data breach exposes guest bookings, contact details",
-   "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-16T21:37+00:00"
   },
   {
    "title": "Warner plans AI focus as Senate Intel Committee chair",
@@ -34,38 +122,6 @@
    "date": "2026-12-16T20:52+00:00"
   },
   {
-   "title": "Resy dining reservation service taken offline after security incident",
-   "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-16T20:46+00:00"
-  },
-  {
-   "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
-   "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-16T20:43+00:00"
-  },
-  {
-   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-16T20:42+00:00"
-  },
-  {
-   "title": "States sue AI giants to halt development of new models",
-   "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-16T18:54+00:00"
-  },
-  {
    "title": "Vägledning för att hantera aktuella sårbarheter i Microsoft-produkter",
    "url": "https://www.cert.se/2026/12/vagledning-for-att-hantera-aktuella-sarbarheter-i-Microsoft-produkter.html",
    "source": "CERT-SE",
@@ -74,44 +130,12 @@
    "date": "2026-12-16T15:20+00:00"
   },
   {
-   "title": "Minnespriserna förväntas sjunka från 2028",
-   "url": "https://computersweden.se/article/4261791/minnespriserna-forvantas-sjunka-fran-2028.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-16T15:05+00:00"
-  },
-  {
-   "title": "EU vill säkra sällsynta jordartsmetaller från miljoner gamla mobiler",
-   "url": "https://computersweden.se/article/4261724/eu-vill-sakra-sallsynta-jordartsmetaller-fran-miljoner-gamla-mobiler.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-16T15:04+00:00"
-  },
-  {
-   "title": "Microsoft Copilot uppges nu ha över 80 miljoner användare varje vecka",
-   "url": "https://computersweden.se/article/4261767/microsoft-copilot-uppges-nu-ha-over-80-miljoner-anvandare-varje-vecka.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-16T15:03+00:00"
-  },
-  {
    "title": "Bots have taken over the internet. The data confirms it",
    "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
    "source": "MIT Technology Review",
    "lang": "en",
    "topic": "it",
    "date": "2026-12-16T14:00+00:00"
-  },
-  {
-   "title": "Kraftig ökning av dataintrång under hösten",
-   "url": "https://computersweden.se/article/4261627/kraftig-okning-av-dataintrang-under-hosten.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-16T11:32+00:00"
   },
   {
    "title": "Introducing AI @ Work",
@@ -130,28 +154,12 @@
    "date": "2026-12-16T03:00+00:00"
   },
   {
-   "title": "AI taught robots to think. Now they need to learn to move.",
-   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-15T08:24+00:00"
-  },
-  {
    "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
    "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
    "source": "Ars Technica",
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-14T21:38+00:00"
-  },
-  {
-   "title": "We might be easier to clone than we think",
-   "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-14T18:07+00:00"
   },
   {
    "title": "VMware now requires “entitlement-verified logins” to access support articles",
@@ -184,14 +192,6 @@
    "lang": "sv",
    "topic": "sec",
    "date": "2026-12-11T13:00+00:00"
-  },
-  {
-   "title": "Kritisk sårbarhet i FortiManager och FortiAnalyzer",
-   "url": "https://www.cert.se/2026/12/kritisk-sarbarhet-i-fortimanager-och-fortianalyzer.html",
-   "source": "CERT-SE",
-   "lang": "sv",
-   "topic": "sec",
-   "date": "2026-12-11T12:10+00:00"
   }
  ]
 }
