@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-17T18:25+00:00",
+ "updated": "2026-12-18T00:33+00:00",
  "items": [
+  {
+   "title": "Booking.com warns of third-party breach exposing ID verification data",
+   "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-17T20:19+00:00"
+  },
+  {
+   "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+   "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-17T19:33+00:00"
+  },
+  {
+   "title": "Redis suffers security breach exposing customer database backups",
+   "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-17T19:24+00:00"
+  },
+  {
+   "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+   "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-17T18:30+00:00"
+  },
   {
    "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
    "url": "https://therecord.media/canada-alberta-cyberattack-data",
@@ -24,22 +56,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-17T16:38+00:00"
-  },
-  {
-   "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-   "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-17T15:29+00:00"
-  },
-  {
-   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-17T15:01+00:00"
   },
   {
    "title": "House votes to extend powerful surveillance law, but faces obstacles in Senate",
@@ -79,14 +95,6 @@
    "source": "Computer Sweden",
    "lang": "sv",
    "topic": "it",
-   "date": "2026-12-17T14:28+00:00"
-  },
-  {
-   "title": "Suspected Chinese hackers use Telegram to target organization in Belarus",
-   "url": "https://therecord.media/belarus-silver-fox-china-malware",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
    "date": "2026-12-17T14:28+00:00"
   },
   {
@@ -136,14 +144,6 @@
    "lang": "en",
    "topic": "it",
    "date": "2026-12-16T14:00+00:00"
-  },
-  {
-   "title": "Introducing AI @ Work",
-   "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-16T10:00+00:00"
   },
   {
    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
