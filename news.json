@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-18T11:17+00:00",
+ "updated": "2026-12-18T18:07+00:00",
  "items": [
+  {
+   "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+   "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+   "source": "Ars Technica",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-18T17:23+00:00"
+  },
+  {
+   "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-18T15:22+00:00"
+  },
+  {
+   "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+   "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-18T15:21+00:00"
+  },
+  {
+   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+   "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-18T15:00+00:00"
+  },
+  {
+   "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
+   "url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-18T14:20+00:00"
+  },
+  {
+   "title": "Årets julklapp är en brandsläckare",
+   "url": "https://computersweden.se/article/4262987/arets-julklapp-ar-en-brandslackare.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-18T12:01+00:00"
+  },
+  {
+   "title": "Lovable lanserar vibekodning av IOS- och Android-appar",
+   "url": "https://computersweden.se/article/4263067/lovable-lanserar-vibekodning-av-ios-och-android-appar.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-18T11:44+00:00"
+  },
+  {
+   "title": "Mistral utmanar Kinas AI-jättar med två nya modeller",
+   "url": "https://computersweden.se/article/4263077/mistral-utmanar-kinas-ai-jattar-med-tva-nya-modeller.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-18T11:44+00:00"
+  },
+  {
+   "title": "Open AI:s nya AI-modell kan lista ut pinkoder genom att analysera fingerrörelser",
+   "url": "https://computersweden.se/article/4263073/open-ais-nya-ai-modell-kan-lista-ut-pinkoder-genom-att-analysera-fingerrorelser.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-18T11:43+00:00"
+  },
+  {
+   "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+   "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-18T11:26+00:00"
+  },
+  {
+   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-18T11:24+00:00"
+  },
   {
    "title": "Deloitte data breach exposed info of nearly 390,000 employees",
    "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
@@ -18,28 +106,12 @@
    "date": "2026-12-18T10:00+00:00"
   },
   {
-   "title": "The shocking methane math of the data center development boom",
+   "title": "The shocking methane math of the data center boom",
    "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
    "source": "MIT Technology Review",
    "lang": "en",
    "topic": "it",
    "date": "2026-12-18T10:00+00:00"
-  },
-  {
-   "title": "Google begränsar sökresultaten för icke-inloggade",
-   "url": "https://computersweden.se/article/4262754/google-begransar-sokresultaten-for-icke-inloggade.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-18T09:45+00:00"
-  },
-  {
-   "title": "Adobe gör det möjligt att stänga av AI-funktioner i Photoshop",
-   "url": "https://computersweden.se/article/4262764/adobe-gor-det-mojligt-att-stanga-av-ai-funktioner-i-photoshop.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-18T09:45+00:00"
   },
   {
    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
@@ -50,76 +122,12 @@
    "date": "2026-12-18T09:16+00:00"
   },
   {
-   "title": "7 sätt att hitta affärsnytta i AI-projekt",
-   "url": "https://computersweden.se/article/4262359/7-satt-att-omvandla-ai-utforskningar-till-vardefulla-tjanster.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-18T04:00+00:00"
-  },
-  {
-   "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
-   "url": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-18T00:00+00:00"
-  },
-  {
-   "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
-   "url": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-18T00:00+00:00"
-  },
-  {
-   "title": "Booking.com warns of third-party breach exposing ID verification data",
-   "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-17T20:19+00:00"
-  },
-  {
-   "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
-   "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-17T19:33+00:00"
-  },
-  {
-   "title": "Redis suffers security breach exposing customer database backups",
-   "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-17T19:24+00:00"
-  },
-  {
    "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
    "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
    "source": "MIT Technology Review",
    "lang": "en",
    "topic": "it",
    "date": "2026-12-17T18:30+00:00"
-  },
-  {
-   "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
-   "url": "https://therecord.media/canada-alberta-cyberattack-data",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-17T17:45+00:00"
-  },
-  {
-   "title": "Microsoft varnar för pågående attacker mot Windows-servrar",
-   "url": "https://computersweden.se/article/4262561/microsoft-varnar-for-pagaende-attacker-mot-windows-servrar.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-17T14:30+00:00"
   },
   {
    "title": "Why is the world so worried about China’s control of rare earths?",
@@ -184,14 +192,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-11T13:07+00:00"
-  },
-  {
-   "title": "Allvarlig sårbarhet i PAN-OS och Panorama",
-   "url": "https://www.cert.se/2026/12/allvarlig-sarbarhet-i-pan-os-och-panorama.html",
-   "source": "CERT-SE",
-   "lang": "sv",
-   "topic": "sec",
-   "date": "2026-12-11T13:00+00:00"
   }
  ]
 }
