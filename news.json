@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-18T18:07+00:00",
+ "updated": "2026-12-19T00:28+00:00",
  "items": [
+  {
+   "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+   "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+   "source": "Ars Technica",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-18T22:55+00:00"
+  },
+  {
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-18T22:41+00:00"
+  },
+  {
+   "title": "FreshBooks takes accounting platform offline after security threat",
+   "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-18T21:11+00:00"
+  },
+  {
+   "title": "State Department takes systems offline amid cybersecurity investigation",
+   "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+   "source": "Ars Technica",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-18T20:48+00:00"
+  },
+  {
+   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+   "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-18T20:12+00:00"
+  },
+  {
+   "title": "Side-channel attack could leak 1Password vault data to any site",
+   "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-18T19:54+00:00"
+  },
+  {
+   "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
+   "url": "https://therecord.media/italy-social-media-ban-children",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-18T18:32+00:00"
+  },
   {
    "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
    "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
@@ -24,14 +80,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-18T15:21+00:00"
-  },
-  {
-   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-   "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-18T15:00+00:00"
   },
   {
    "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
@@ -74,31 +122,7 @@
    "date": "2026-12-18T11:43+00:00"
   },
   {
-   "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
-   "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-18T11:26+00:00"
-  },
-  {
-   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-18T11:24+00:00"
-  },
-  {
-   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-   "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-18T10:20+00:00"
-  },
-  {
-   "title": "Why people aren’t always onboard with longevity research",
+   "title": "Why people aren’t always on board with longevity research",
    "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
    "source": "MIT Technology Review",
    "lang": "en",
@@ -112,14 +136,6 @@
    "lang": "en",
    "topic": "it",
    "date": "2026-12-18T10:00+00:00"
-  },
-  {
-   "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-18T09:16+00:00"
   },
   {
    "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
@@ -176,22 +192,6 @@
    "lang": "en",
    "topic": "it",
    "date": "2026-12-11T21:21+00:00"
-  },
-  {
-   "title": "Allvarlig sårbarhet i Microsoft IIS",
-   "url": "https://www.cert.se/2026/12/allvarlig-sarbarhet-i-microsoft-iis.html",
-   "source": "CERT-SE",
-   "lang": "sv",
-   "topic": "sec",
-   "date": "2026-12-11T14:15+00:00"
-  },
-  {
-   "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-   "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-   "source": "Krebs on Security",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-11T13:07+00:00"
   }
  ]
 }
