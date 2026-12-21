@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-21T00:23+00:00",
+ "updated": "2026-12-21T12:57+00:00",
  "items": [
+  {
+   "title": "Nestlé data breach exposed information of 1 million accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-21T12:56+00:00"
+  },
+  {
+   "title": "Microsoft trycker på gasen – kvantsäker kryptering redan 2027",
+   "url": "https://computersweden.se/article/4263770/microsoft-trycker-pa-gasen-kvantsaker-kryptering-redan-2027.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-21T12:01+00:00"
+  },
+  {
+   "title": "Falsk jobbintervju bakom cyberattacken mot 1Password",
+   "url": "https://computersweden.se/article/4263788/falsk-jobbintervju-bakom-cyberattacken-mot-1password.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-21T12:01+00:00"
+  },
+  {
+   "title": "Meta släpper Muse Glimmer 1.5 – kan köras lokalt på datorn",
+   "url": "https://computersweden.se/article/4263802/meta-slapper-muse-glimmer-1-5-kan-koras-lokalt-pa-datorn.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-21T12:00+00:00"
+  },
+  {
+   "title": "European railway operator Eurostar discloses data breach",
+   "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-21T11:38+00:00"
+  },
+  {
+   "title": "The six worst technologies of 2026",
+   "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-21T10:00+00:00"
+  },
+  {
+   "title": "Microsoft-chefen: AI-attacker kan bli en permanent kostnad för världsekonomin",
+   "url": "https://computersweden.se/article/4263673/microsoft-chefen-ai-attacker-kan-bli-en-permanent-kostnad-for-varldsekonomin.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-21T09:37+00:00"
+  },
+  {
+   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-21T03:53+00:00"
+  },
   {
    "title": "Senate approves FISA renewal, sending it to Trump",
    "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
@@ -26,36 +90,12 @@
    "date": "2026-12-20T15:26+00:00"
   },
   {
-   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-19T15:26+00:00"
-  },
-  {
-   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-19T15:17+00:00"
-  },
-  {
    "title": "PBS station learned “important lessons” after losing access to 50TB of data",
    "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
    "source": "Ars Technica",
    "lang": "en",
    "topic": "it",
    "date": "2026-12-18T22:55+00:00"
-  },
-  {
-   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-18T22:41+00:00"
   },
   {
    "title": "State Department takes systems offline amid cybersecurity investigation",
@@ -90,38 +130,6 @@
    "date": "2026-12-18T15:22+00:00"
   },
   {
-   "title": "Årets julklapp är en brandsläckare",
-   "url": "https://computersweden.se/article/4262987/arets-julklapp-ar-en-brandslackare.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-18T12:01+00:00"
-  },
-  {
-   "title": "Lovable lanserar vibekodning av IOS- och Android-appar",
-   "url": "https://computersweden.se/article/4263067/lovable-lanserar-vibekodning-av-ios-och-android-appar.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-18T11:44+00:00"
-  },
-  {
-   "title": "Mistral utmanar Kinas AI-jättar med två nya modeller",
-   "url": "https://computersweden.se/article/4263077/mistral-utmanar-kinas-ai-jattar-med-tva-nya-modeller.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-18T11:44+00:00"
-  },
-  {
-   "title": "Open AI:s nya AI-modell kan lista ut pinkoder genom att analysera fingerrörelser",
-   "url": "https://computersweden.se/article/4263073/open-ais-nya-ai-modell-kan-lista-ut-pinkoder-genom-att-analysera-fingerrorelser.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-18T11:43+00:00"
-  },
-  {
    "title": "Why people aren’t always on board with longevity research",
    "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
    "source": "MIT Technology Review",
@@ -144,14 +152,6 @@
    "lang": "en",
    "topic": "it",
    "date": "2026-12-17T18:30+00:00"
-  },
-  {
-   "title": "Why is the world so worried about China’s control of rare earths?",
-   "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-17T11:00+00:00"
   },
   {
    "title": "BM26-005 Sårbarhet i Ciscos VPN-webbserver",
