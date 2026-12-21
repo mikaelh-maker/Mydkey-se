@@ -1,13 +1,77 @@
 {
- "updated": "2026-12-21T12:57+00:00",
+ "updated": "2026-12-21T21:39+00:00",
  "items": [
   {
-   "title": "Nestlé data breach exposed information of 1 million accounts",
-   "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+   "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
+   "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-21T21:20+00:00"
+  },
+  {
+   "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+   "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
    "source": "BleepingComputer",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-21T12:56+00:00"
+   "date": "2026-12-21T21:02+00:00"
+  },
+  {
+   "title": "Why biologists sense an AI reckoning ahead",
+   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-21T19:26+00:00"
+  },
+  {
+   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-21T19:02+00:00"
+  },
+  {
+   "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+   "url": "https://therecord.media/quest-cyberattack-data-sec",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-21T16:15+00:00"
+  },
+  {
+   "title": "LastPass warns of new phishing attacks targeting master passwords",
+   "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-21T16:01+00:00"
+  },
+  {
+   "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-21T15:26+00:00"
+  },
+  {
+   "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
+   "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-21T15:00+00:00"
+  },
+  {
+   "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+   "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-21T13:15+00:00"
   },
   {
    "title": "Microsoft trycker på gasen – kvantsäker kryptering redan 2027",
@@ -34,14 +98,6 @@
    "date": "2026-12-21T12:00+00:00"
   },
   {
-   "title": "European railway operator Eurostar discloses data breach",
-   "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-21T11:38+00:00"
-  },
-  {
    "title": "The six worst technologies of 2026",
    "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
    "source": "MIT Technology Review",
@@ -56,38 +112,6 @@
    "lang": "sv",
    "topic": "it",
    "date": "2026-12-21T09:37+00:00"
-  },
-  {
-   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-21T03:53+00:00"
-  },
-  {
-   "title": "Senate approves FISA renewal, sending it to Trump",
-   "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-20T16:43+00:00"
-  },
-  {
-   "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
-   "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-20T16:22+00:00"
-  },
-  {
-   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-   "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-20T15:26+00:00"
   },
   {
    "title": "PBS station learned “important lessons” after losing access to 50TB of data",
@@ -106,28 +130,12 @@
    "date": "2026-12-18T20:48+00:00"
   },
   {
-   "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
-   "url": "https://therecord.media/italy-social-media-ban-children",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-18T18:32+00:00"
-  },
-  {
    "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
    "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
    "source": "Ars Technica",
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-18T17:23+00:00"
-  },
-  {
-   "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
-   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-18T15:22+00:00"
   },
   {
    "title": "Why people aren’t always on board with longevity research",
@@ -144,14 +152,6 @@
    "lang": "en",
    "topic": "it",
    "date": "2026-12-18T10:00+00:00"
-  },
-  {
-   "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
-   "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-17T18:30+00:00"
   },
   {
    "title": "BM26-005 Sårbarhet i Ciscos VPN-webbserver",
@@ -184,14 +184,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-14T21:38+00:00"
-  },
-  {
-   "title": "VMware now requires “entitlement-verified logins” to access support articles",
-   "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
-   "source": "Ars Technica",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-11T21:21+00:00"
   }
  ]
 }
