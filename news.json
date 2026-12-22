@@ -1,6 +1,110 @@
 {
- "updated": "2026-12-21T21:39+00:00",
+ "updated": "2026-12-22T12:41+00:00",
  "items": [
+  {
+   "title": "AI agents used in hacking campaign targeting US, European defense industries",
+   "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-22T12:19+00:00"
+  },
+  {
+   "title": "Archetyp dark web marketplace admin gets nine years in prison",
+   "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-22T12:17+00:00"
+  },
+  {
+   "title": "Open AI ger vissa företag tillgång till osläppta AI-modeller",
+   "url": "https://computersweden.se/article/4264313/open-ai-ger-vissa-foretag-tillgang-till-oslappta-ai-modeller.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-22T12:13+00:00"
+  },
+  {
+   "title": "Apple täpper till allvarlig sårbarhet i Iphone",
+   "url": "https://computersweden.se/article/4264329/apple-tapper-till-allvarlig-sarbarhet-i-iphone.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-22T12:12+00:00"
+  },
+  {
+   "title": "Allt vanligare med återanvända minnen i mobiltelefoner",
+   "url": "https://computersweden.se/article/4264376/allt-vanligare-med-ateranvanda-minnen-i-mobiltelefoner.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-22T12:12+00:00"
+  },
+  {
+   "title": "Anthropic släpper nya AI-modeller – bättre 3d-stöd bland nyheterna",
+   "url": "https://computersweden.se/article/4264333/anthropic-slapper-nya-ai-modeller-battre-3d-stod-bland-nyheterna.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-22T12:11+00:00"
+  },
+  {
+   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-22T11:11+00:00"
+  },
+  {
+   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-22T10:05+00:00"
+  },
+  {
+   "title": "AI in science: 5 existential questions, answered",
+   "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-22T10:00+00:00"
+  },
+  {
+   "title": "MIT Technology Review’s most popular stories of 2026",
+   "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-22T10:00+00:00"
+  },
+  {
+   "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+   "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-22T09:01+00:00"
+  },
+  {
+   "title": "British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen",
+   "url": "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-22T00:00+00:00"
+  },
+  {
+   "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+   "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+   "source": "Krebs on Security",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-21T23:05+00:00"
+  },
   {
    "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
    "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
@@ -8,14 +112,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-21T21:20+00:00"
-  },
-  {
-   "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
-   "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-21T21:02+00:00"
   },
   {
    "title": "Why biologists sense an AI reckoning ahead",
@@ -26,14 +122,6 @@
    "date": "2026-12-21T19:26+00:00"
   },
   {
-   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-21T19:02+00:00"
-  },
-  {
    "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
    "url": "https://therecord.media/quest-cyberattack-data-sec",
    "source": "The Record",
@@ -42,76 +130,12 @@
    "date": "2026-12-21T16:15+00:00"
   },
   {
-   "title": "LastPass warns of new phishing attacks targeting master passwords",
-   "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-21T16:01+00:00"
-  },
-  {
-   "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-   "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-21T15:26+00:00"
-  },
-  {
-   "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
-   "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-21T15:00+00:00"
-  },
-  {
-   "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
-   "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-21T13:15+00:00"
-  },
-  {
-   "title": "Microsoft trycker på gasen – kvantsäker kryptering redan 2027",
-   "url": "https://computersweden.se/article/4263770/microsoft-trycker-pa-gasen-kvantsaker-kryptering-redan-2027.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-21T12:01+00:00"
-  },
-  {
-   "title": "Falsk jobbintervju bakom cyberattacken mot 1Password",
-   "url": "https://computersweden.se/article/4263788/falsk-jobbintervju-bakom-cyberattacken-mot-1password.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-21T12:01+00:00"
-  },
-  {
-   "title": "Meta släpper Muse Glimmer 1.5 – kan köras lokalt på datorn",
-   "url": "https://computersweden.se/article/4263802/meta-slapper-muse-glimmer-1-5-kan-koras-lokalt-pa-datorn.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-21T12:00+00:00"
-  },
-  {
    "title": "The six worst technologies of 2026",
    "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
    "source": "MIT Technology Review",
    "lang": "en",
    "topic": "it",
    "date": "2026-12-21T10:00+00:00"
-  },
-  {
-   "title": "Microsoft-chefen: AI-attacker kan bli en permanent kostnad för världsekonomin",
-   "url": "https://computersweden.se/article/4263673/microsoft-chefen-ai-attacker-kan-bli-en-permanent-kostnad-for-varldsekonomin.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-21T09:37+00:00"
   },
   {
    "title": "PBS station learned “important lessons” after losing access to 50TB of data",
@@ -136,22 +160,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-18T17:23+00:00"
-  },
-  {
-   "title": "Why people aren’t always on board with longevity research",
-   "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-18T10:00+00:00"
-  },
-  {
-   "title": "The shocking methane math of the data center boom",
-   "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-18T10:00+00:00"
   },
   {
    "title": "BM26-005 Sårbarhet i Ciscos VPN-webbserver",
