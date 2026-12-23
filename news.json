@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-23T01:23+00:00",
+ "updated": "2026-12-23T12:17+00:00",
  "items": [
+  {
+   "title": "EU kritiserar USA:s nya exportkontroller för AI-chipp",
+   "url": "https://computersweden.se/article/4264806/eu-kritiserar-usas-nya-exportkontroller-for-ai-chipp.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-23T11:45+00:00"
+  },
+  {
+   "title": "Anthropics AI-agenter fuskar och ljuger mer än man trott",
+   "url": "https://computersweden.se/article/4264779/anthropics-ai-agenter-fuskar-och-ljuger-mer-an-man-trott.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-23T11:45+00:00"
+  },
+  {
+   "title": "Ivanti stänger ner molntjänst efter AI-driven cyberattack",
+   "url": "https://computersweden.se/article/4264854/ivanti-stanger-ner-molntjanst-efter-ai-driven-cyberattack.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-23T11:44+00:00"
+  },
+  {
+   "title": "McKinsey drar i bromsen – anställda använder AI för mycket",
+   "url": "https://computersweden.se/article/4264852/mckinsey-drar-i-bromsen-anstallda-anvander-ai-for-mycket.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-23T11:43+00:00"
+  },
+  {
+   "title": "Financial services giant Voya discloses data breach affecting advisors",
+   "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-23T10:40+00:00"
+  },
+  {
+   "title": "This astrophysicist’s techniques could reveal the very first stars",
+   "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-23T10:00+00:00"
+  },
+  {
+   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-23T09:34+00:00"
+  },
+  {
+   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+   "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-23T08:30+00:00"
+  },
   {
    "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
    "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
@@ -8,22 +72,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-22T22:32+00:00"
-  },
-  {
-   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-22T21:25+00:00"
-  },
-  {
-   "title": "German police investigate teen behind AI-built Prime Market drug platform",
-   "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-22T18:50+00:00"
   },
   {
    "title": "FTC sues Roblox, alleging it failed to protect children from predators",
@@ -40,14 +88,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-22T17:39+00:00"
-  },
-  {
-   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-   "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-22T16:32+00:00"
   },
   {
    "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
@@ -72,38 +112,6 @@
    "lang": "sv",
    "topic": "sec",
    "date": "2026-12-22T13:05+00:00"
-  },
-  {
-   "title": "Open AI ger vissa företag tillgång till osläppta AI-modeller",
-   "url": "https://computersweden.se/article/4264313/open-ai-ger-vissa-foretag-tillgang-till-oslappta-ai-modeller.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-22T12:13+00:00"
-  },
-  {
-   "title": "Apple täpper till allvarlig sårbarhet i Iphone",
-   "url": "https://computersweden.se/article/4264329/apple-tapper-till-allvarlig-sarbarhet-i-iphone.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-22T12:12+00:00"
-  },
-  {
-   "title": "Allt vanligare med återanvända minnen i mobiltelefoner",
-   "url": "https://computersweden.se/article/4264376/allt-vanligare-med-ateranvanda-minnen-i-mobiltelefoner.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-22T12:12+00:00"
-  },
-  {
-   "title": "Anthropic släpper nya AI-modeller – bättre 3d-stöd bland nyheterna",
-   "url": "https://computersweden.se/article/4264333/anthropic-slapper-nya-ai-modeller-battre-3d-stod-bland-nyheterna.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-22T12:11+00:00"
   },
   {
    "title": "AI in science: 5 existential questions, answered",
@@ -136,14 +144,6 @@
    "lang": "en",
    "topic": "it",
    "date": "2026-12-21T19:26+00:00"
-  },
-  {
-   "title": "The six worst technologies of 2026",
-   "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-21T10:00+00:00"
   },
   {
    "title": "PBS station learned “important lessons” after losing access to 50TB of data",
