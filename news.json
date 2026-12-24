@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-24T12:26+00:00",
+ "updated": "2026-12-24T19:31+00:00",
  "items": [
+  {
+   "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+   "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-24T15:00+00:00"
+  },
+  {
+   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+   "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-24T14:00+00:00"
+  },
+  {
+   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-24T13:02+00:00"
+  },
   {
    "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
    "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
@@ -31,7 +55,7 @@
    "source": "The Record",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-24T00:00+00:00"
+   "date": "2026-12-24T09:30+00:00"
   },
   {
    "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
@@ -40,22 +64,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-23T21:25+00:00"
-  },
-  {
-   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-   "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-23T20:56+00:00"
-  },
-  {
-   "title": "Australian agencies pause online services over holidays to thwart hackers",
-   "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-23T20:19+00:00"
   },
   {
    "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
@@ -88,14 +96,6 @@
    "lang": "en",
    "topic": "it",
    "date": "2026-12-23T17:00+00:00"
-  },
-  {
-   "title": "Fidelity becomes latest UK investment platform to report data breach",
-   "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-23T16:30+00:00"
   },
   {
    "title": "EU kritiserar USA:s nya exportkontroller för AI-chipp",
