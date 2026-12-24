@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-24T01:27+00:00",
+ "updated": "2026-12-24T12:26+00:00",
  "items": [
+  {
+   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-24T10:50+00:00"
+  },
+  {
+   "title": "AI is giving people an extreme case of future shock",
+   "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-24T10:00+00:00"
+  },
+  {
+   "title": "MongoDB warns of critical flaw enabling admin password resets",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-24T09:49+00:00"
+  },
+  {
+   "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+   "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-24T00:00+00:00"
+  },
   {
    "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
    "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
@@ -32,22 +64,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-23T20:00+00:00"
-  },
-  {
-   "title": "W3C resets all account passwords after hackers breach its systems",
-   "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-23T18:33+00:00"
-  },
-  {
-   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-   "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-23T17:40+00:00"
   },
   {
    "title": "The problem with crop-based jet fuel",
@@ -82,14 +98,6 @@
    "date": "2026-12-23T16:30+00:00"
   },
   {
-   "title": "Suspected scam compound boss extradited to US from Japan",
-   "url": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-23T15:20+00:00"
-  },
-  {
    "title": "EU kritiserar USA:s nya exportkontroller för AI-chipp",
    "url": "https://computersweden.se/article/4264806/eu-kritiserar-usas-nya-exportkontroller-for-ai-chipp.html",
    "source": "Computer Sweden",
@@ -120,14 +128,6 @@
    "lang": "sv",
    "topic": "it",
    "date": "2026-12-23T11:43+00:00"
-  },
-  {
-   "title": "This astrophysicist’s techniques could reveal the very first stars",
-   "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-23T10:00+00:00"
   },
   {
    "title": "Säkerställ beredskap för cyberhot inför jul- och nyårshelgerna",
