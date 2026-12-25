@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-25T12:12+00:00",
+ "updated": "2026-12-25T19:18+00:00",
  "items": [
+  {
+   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-25T15:21+00:00"
+  },
   {
    "title": "Tiny trackers are unlocking the lives of insects",
    "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
@@ -40,14 +48,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-24T13:02+00:00"
-  },
-  {
-   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-   "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-24T10:50+00:00"
   },
   {
    "title": "AI is giving people an extreme case of future shock",
