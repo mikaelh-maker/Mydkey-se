@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-24T19:31+00:00",
+ "updated": "2026-12-25T01:18+00:00",
  "items": [
+  {
+   "title": "Singapore healthcare data breach impacts 1.1 million people",
+   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-24T20:35+00:00"
+  },
   {
    "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
    "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
@@ -40,14 +48,6 @@
    "lang": "en",
    "topic": "it",
    "date": "2026-12-24T10:00+00:00"
-  },
-  {
-   "title": "MongoDB warns of critical flaw enabling admin password resets",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-24T09:49+00:00"
   },
   {
    "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
