@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:10+00:00",
+ "updated": "2026-12-26T11:40+00:00",
  "items": [
   {
    "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
@@ -184,14 +184,6 @@
    "lang": "sv",
    "topic": "sec",
    "date": "2026-12-16T15:20+00:00"
-  },
-  {
-   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-   "source": "Krebs on Security",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-16T03:00+00:00"
   }
  ]
 }
