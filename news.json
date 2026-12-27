@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-27T11:46+00:00",
+ "updated": "2026-12-27T18:28+00:00",
  "items": [
+  {
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-27T16:40+00:00"
+  },
+  {
+   "title": "Rogers warns of data breach impacting internet and TV customers",
+   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-27T15:37+00:00"
+  },
   {
    "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
    "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
@@ -16,22 +32,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-26T15:32+00:00"
-  },
-  {
-   "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-   "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-26T14:31+00:00"
-  },
-  {
-   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-   "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-25T15:21+00:00"
   },
   {
    "title": "Tiny trackers are unlocking the lives of insects",
