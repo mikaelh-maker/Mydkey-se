@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:45+00:00",
+ "updated": "2026-12-27T11:46+00:00",
  "items": [
   {
    "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
@@ -168,14 +168,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-18T17:23+00:00"
-  },
-  {
-   "title": "BM26-005 Sårbarhet i Ciscos VPN-webbserver",
-   "url": "https://www.cert.se/2026/12/sarbarhet-i-ciscos-vpn-webbserver.html",
-   "source": "CERT-SE",
-   "lang": "sv",
-   "topic": "sec",
-   "date": "2026-12-17T09:50+00:00"
   }
  ]
 }
