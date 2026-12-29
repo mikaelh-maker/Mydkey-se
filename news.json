@@ -1,29 +1,93 @@
 {
- "updated": "2026-12-29T01:05+00:00",
+ "updated": "2026-12-29T13:30+00:00",
  "items": [
   {
-   "title": "Japan suspends some online services after My Number Portal breach",
-   "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-   "source": "BleepingComputer",
+   "title": "Russia arrests cybersecurity executive suspected of spying for Ukraine",
+   "url": "https://therecord.media/russia-ukraine-cyber-arrest-fsb",
+   "source": "The Record",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-28T22:51+00:00"
+   "date": "2026-12-29T13:00+00:00"
   },
   {
-   "title": "Blackboard confirms security breach behind global LMS outage",
-   "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+   "title": "Red Hat takes Ansible Galaxy offline following security breach",
+   "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
    "source": "BleepingComputer",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-28T21:37+00:00"
+   "date": "2026-12-29T12:28+00:00"
   },
   {
-   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+   "title": "Veckonummer ställer till det för Iphone-användare",
+   "url": "https://computersweden.se/article/4265489/veckonummer-staller-till-det-for-iphone-anvandare.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-29T11:23+00:00"
+  },
+  {
+   "title": "Många teknikord på årets nyordslista",
+   "url": "https://computersweden.se/article/4111920/manga-teknikord-pa-arets-nyordslista.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-29T11:01+00:00"
+  },
+  {
+   "title": "Microsoft Defender fails to block malicious sites on iPhones",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
    "source": "BleepingComputer",
    "lang": "en",
    "topic": "sec",
-   "date": "2026-12-28T19:59+00:00"
+   "date": "2026-12-29T10:56+00:00"
+  },
+  {
+   "title": "Tio svenska kommuner drabbade av dataintrång",
+   "url": "https://computersweden.se/article/4265480/tio-svenska-kommuner-drabbade-av-dataintrang.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-29T10:49+00:00"
+  },
+  {
+   "title": "Studie: AI-chattbotar överger säkra medicinska råd om användaren säger emot",
+   "url": "https://computersweden.se/article/4265475/studie-ai-chattbotar-overger-sakra-medicinska-rad-om-anvandaren-sager-emot.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-29T10:06+00:00"
+  },
+  {
+   "title": "How will we know when we’ve found life beyond Earth?",
+   "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-29T10:00+00:00"
+  },
+  {
+   "title": "Four predictions for cybersecurity in 2027",
+   "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-29T10:00+00:00"
+  },
+  {
+   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-29T09:16+00:00"
+  },
+  {
+   "title": "Citrix discloses breach, urges customers to rotate credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-29T08:14+00:00"
   },
   {
    "title": "University of Arizona delays classes after cyberattack",
@@ -50,60 +114,12 @@
    "date": "2026-12-28T17:15+00:00"
   },
   {
-   "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
-   "url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-28T16:45+00:00"
-  },
-  {
-   "title": "Mistral AI discloses breach, asks users to rotate credentials",
-   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-28T15:45+00:00"
-  },
-  {
    "title": "2026 was the year that AI changed security forever",
    "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
    "source": "Ars Technica",
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-28T13:00+00:00"
-  },
-  {
-   "title": "Google slopar två populära funktioner i Gmail",
-   "url": "https://computersweden.se/article/4265396/google-slopar-tva-populara-funktioner-i-gmail.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-28T11:54+00:00"
-  },
-  {
-   "title": "Coinbase bekräftar omfattande cyberattack",
-   "url": "https://computersweden.se/article/4265383/coinbase-bekraftar-omfattande-cyberattack.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-28T11:27+00:00"
-  },
-  {
-   "title": "Senaste versionen av Kali Linux bjuder på 5 nya verktyg",
-   "url": "https://computersweden.se/article/4191501/senaste-versionen-av-kali-linux-bjuder-pa-nya-verktyg.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-28T10:39+00:00"
-  },
-  {
-   "title": "Trump vägrar skriva under ny lag om AI-chipp",
-   "url": "https://computersweden.se/article/4265364/trump-vagrar-skriva-under-ny-lag-om-ai-chipp.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-28T10:33+00:00"
   },
   {
    "title": "This invisible light could make indoor air safer",
@@ -120,22 +136,6 @@
    "lang": "en",
    "topic": "it",
    "date": "2026-12-28T10:00+00:00"
-  },
-  {
-   "title": "Tiny trackers are unlocking the lives of insects",
-   "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-25T10:00+00:00"
-  },
-  {
-   "title": "AI is giving people an extreme case of future shock",
-   "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-24T10:00+00:00"
   },
   {
    "title": "Säkerställ beredskap för cyberhot inför jul- och nyårshelgerna",
