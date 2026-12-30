@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-29T22:42+00:00",
+ "updated": "2026-12-30T12:49+00:00",
  "items": [
+  {
+   "title": "Microsoft skärper inloggningskraven för Exchange Online",
+   "url": "https://computersweden.se/article/4265699/microsoft-skarper-inloggningskraven-for-exchange-online.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-30T11:41+00:00"
+  },
+  {
+   "title": "Coinbase hävdar att kundernas konton inte är i fara efter cyberattacken",
+   "url": "https://computersweden.se/article/4265693/coinbase-havdar-att-kundernas-konton-inte-ar-i-fara-efter-cyberattacken.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-30T11:12+00:00"
+  },
+  {
+   "title": "Sårbarhet i Sonicwalls brandväggar utnyttjas av hackare",
+   "url": "https://computersweden.se/article/1293262/sarbarhet-i-sonicwalls-brandvaggar-kan-utnyttjas-av-hackare.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-30T10:49+00:00"
+  },
+  {
+   "title": "Here are the climate highs and lows of 2026",
+   "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-30T10:00+00:00"
+  },
+  {
+   "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+   "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-30T10:00+00:00"
+  },
+  {
+   "title": "Metas AI-chef kallade människor för “dumma” – spår framtid där ingen arbetar",
+   "url": "https://computersweden.se/article/4265661/metas-ai-chef-kallade-manniskor-for-dumma-spar-framtid-dar-ingen-arbetar.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-30T09:30+00:00"
+  },
+  {
+   "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-30T09:16+00:00"
+  },
+  {
+   "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+   "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-30T08:14+00:00"
+  },
+  {
+   "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+   "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+   "source": "Krebs on Security",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-29T23:17+00:00"
+  },
   {
    "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
    "url": "https://therecord.media/wyoming-state-government-cyberattacks",
@@ -42,60 +114,12 @@
    "date": "2026-12-29T16:45+00:00"
   },
   {
-   "title": "Wyoming declares state of emergency after flood of cyberattacks",
-   "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-29T16:32+00:00"
-  },
-  {
    "title": "Testing environment for two AI models penetrated by attacker, Google says",
    "url": "https://therecord.media/google-gemini-cyberattack-ai",
    "source": "The Record",
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-29T15:45+00:00"
-  },
-  {
-   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-   "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-29T15:00+00:00"
-  },
-  {
-   "title": "Veckonummer ställer till det för Iphone-användare",
-   "url": "https://computersweden.se/article/4265489/veckonummer-staller-till-det-for-iphone-anvandare.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-29T11:23+00:00"
-  },
-  {
-   "title": "Många teknikord på årets nyordslista",
-   "url": "https://computersweden.se/article/4111920/manga-teknikord-pa-arets-nyordslista.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-29T11:01+00:00"
-  },
-  {
-   "title": "Tio svenska kommuner drabbade av dataintrång",
-   "url": "https://computersweden.se/article/4265480/tio-svenska-kommuner-drabbade-av-dataintrang.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-29T10:49+00:00"
-  },
-  {
-   "title": "Studie: AI-chattbotar överger säkra medicinska råd om användaren säger emot",
-   "url": "https://computersweden.se/article/4265475/studie-ai-chattbotar-overger-sakra-medicinska-rad-om-anvandaren-sager-emot.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-29T10:06+00:00"
   },
   {
    "title": "How will we know when we’ve found life beyond Earth?",
@@ -120,22 +144,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-28T13:00+00:00"
-  },
-  {
-   "title": "This invisible light could make indoor air safer",
-   "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-28T10:00+00:00"
-  },
-  {
-   "title": "What’s next in space for 2027",
-   "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-28T10:00+00:00"
   },
   {
    "title": "Säkerställ beredskap för cyberhot inför jul- och nyårshelgerna",
