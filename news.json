@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-31T01:42+00:00",
+ "updated": "2026-12-31T13:04+00:00",
  "items": [
+  {
+   "title": "European banks shut off online services as cyberattacks surge",
+   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+   "source": "The Record",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-31T11:00+00:00"
+  },
+  {
+   "title": "How Copenhagen charts a path forward for clean shipping",
+   "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "topic": "it",
+   "date": "2026-12-31T10:00+00:00"
+  },
+  {
+   "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+   "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-31T08:15+00:00"
+  },
+  {
+   "title": "Här är årets mest lästa artiklar",
+   "url": "https://computersweden.se/article/4263688/har-ar-arets-mest-lasta-artiklar-3.html",
+   "source": "Computer Sweden",
+   "lang": "sv",
+   "topic": "it",
+   "date": "2026-12-31T04:01+00:00"
+  },
   {
    "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
    "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
@@ -48,22 +80,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-30T15:26+00:00"
-  },
-  {
-   "title": "Apache Software Foundation discloses breach, resets credentials",
-   "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-30T13:58+00:00"
-  },
-  {
-   "title": "Slovakia confirms cyberattack on government systems",
-   "url": "https://therecord.media/slovakia-cyberattack-government-office",
-   "source": "The Record",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-30T13:15+00:00"
   },
   {
    "title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
@@ -114,14 +130,6 @@
    "date": "2026-12-30T10:00+00:00"
   },
   {
-   "title": "Metas AI-chef kallade människor för “dumma” – spår framtid där ingen arbetar",
-   "url": "https://computersweden.se/article/4265661/metas-ai-chef-kallade-manniskor-for-dumma-spar-framtid-dar-ingen-arbetar.html",
-   "source": "Computer Sweden",
-   "lang": "sv",
-   "topic": "it",
-   "date": "2026-12-30T09:30+00:00"
-  },
-  {
    "title": "Happy 17th Birthday to KrebsOnSecurity.com",
    "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
    "source": "Krebs on Security",
@@ -132,14 +140,6 @@
   {
    "title": "How will we know when we’ve found life beyond Earth?",
    "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-29T10:00+00:00"
-  },
-  {
-   "title": "Four predictions for cybersecurity in 2027",
-   "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
    "source": "MIT Technology Review",
    "lang": "en",
    "topic": "it",
