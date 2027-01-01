@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-31T20:31+00:00",
+ "updated": "2027-01-01T01:54+00:00",
  "items": [
+  {
+   "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2026-12-31T20:56+00:00"
+  },
   {
    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
    "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
@@ -64,14 +72,6 @@
    "lang": "en",
    "topic": "it",
    "date": "2026-12-31T10:00+00:00"
-  },
-  {
-   "title": "New Vim flaw allows Linux, macOS command execution when opening files",
-   "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-31T08:15+00:00"
   },
   {
    "title": "Här är årets mest lästa artiklar",
@@ -160,14 +160,6 @@
    "lang": "sv",
    "topic": "sec",
    "date": "2026-12-22T13:05+00:00"
-  },
-  {
-   "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-   "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-   "source": "Krebs on Security",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-21T23:05+00:00"
   }
  ]
 }
