@@ -1,6 +1,14 @@
 {
- "updated": "2027-01-01T01:54+00:00",
+ "updated": "2027-01-01T13:38+00:00",
  "items": [
+  {
+   "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+   "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "topic": "sec",
+   "date": "2027-01-01T13:31+00:00"
+  },
   {
    "title": "Virginia declares state of emergency over escalating AI cyberattacks",
    "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
@@ -24,14 +32,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-31T15:49+00:00"
-  },
-  {
-   "title": "Zoho confirms data breach after hackers compromise employee accounts",
-   "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "topic": "sec",
-   "date": "2026-12-31T14:45+00:00"
   },
   {
    "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
@@ -64,14 +64,6 @@
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-31T11:00+00:00"
-  },
-  {
-   "title": "How Copenhagen charts a path forward for clean shipping",
-   "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-31T10:00+00:00"
   },
   {
    "title": "Här är årets mest lästa artiklar",
@@ -114,22 +106,6 @@
    "date": "2026-12-30T10:49+00:00"
   },
   {
-   "title": "Here are the climate highs and lows of 2026",
-   "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-30T10:00+00:00"
-  },
-  {
-   "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
-   "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-30T10:00+00:00"
-  },
-  {
    "title": "Happy 17th Birthday to KrebsOnSecurity.com",
    "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
    "source": "Krebs on Security",
@@ -138,28 +114,12 @@
    "date": "2026-12-29T23:17+00:00"
   },
   {
-   "title": "How will we know when we’ve found life beyond Earth?",
-   "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
-   "source": "MIT Technology Review",
-   "lang": "en",
-   "topic": "it",
-   "date": "2026-12-29T10:00+00:00"
-  },
-  {
    "title": "2026 was the year that AI changed security forever",
    "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
    "source": "Ars Technica",
    "lang": "en",
    "topic": "sec",
    "date": "2026-12-28T13:00+00:00"
-  },
-  {
-   "title": "Säkerställ beredskap för cyberhot inför jul- och nyårshelgerna",
-   "url": "https://www.cert.se/2026/12/sakerstall-beredskap-for-cyberhot-infor-jul-och-nyarshelgerna.html",
-   "source": "CERT-SE",
-   "lang": "sv",
-   "topic": "sec",
-   "date": "2026-12-22T13:05+00:00"
   }
  ]
 }
